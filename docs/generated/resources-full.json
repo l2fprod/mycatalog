@@ -7392,14 +7392,14 @@
       "us-south"
     ],
     "geo_tags": [
+      "br-sao",
+      "ca-tor",
+      "jp-tok",
       "eu-de",
       "us-east",
       "eu-gb",
       "us-south",
-      "au-syd",
-      "br-sao",
-      "ca-tor",
-      "jp-tok"
+      "au-syd"
     ],
     "pricing_tags": [
       "allow_internal_users",
@@ -115071,6 +115071,7 @@
       "us-south"
     ],
     "geo_tags": [
+      "au-syd",
       "che01",
       "br-sao",
       "ca-mon",
@@ -115085,8 +115086,7 @@
       "par01",
       "satcon_wdc",
       "us-east",
-      "us-south",
-      "au-syd"
+      "us-south"
     ],
     "pricing_tags": [
       "paygo",
@@ -134334,15 +134334,15 @@
       "us-south"
     ],
     "geo_tags": [
+      "eu-es",
+      "us-south",
+      "eu-gb",
       "br-sao",
       "ca-tor",
       "jp-tok",
       "eu-de",
       "au-syd",
-      "us-east",
-      "eu-es",
-      "us-south",
-      "eu-gb"
+      "us-east"
     ],
     "pricing_tags": [
       "paid",
@@ -139063,13 +139063,13 @@
       "us-south"
     ],
     "geo_tags": [
-      "br-sao",
-      "jp-tok",
-      "us-east",
       "au-syd",
       "eu-gb",
       "eu-de",
-      "us-south"
+      "us-south",
+      "br-sao",
+      "jp-tok",
+      "us-east"
     ],
     "pricing_tags": [
       "allow_internal_users",
@@ -170806,14 +170806,14 @@
           "security"
         ],
         "geo_tags": [
-          "eu-gb",
           "br-sao",
           "ca-tor",
           "eu-de",
           "eu-es",
           "jp-tok",
           "us-east",
-          "us-south"
+          "us-south",
+          "eu-gb"
         ],
         "pricing_tags": [
           "allow_internal_users",
@@ -180155,19 +180155,19 @@
       "us-south"
     ],
     "geo_tags": [
-      "br-sao",
+      "in-che",
       "in-mum",
       "eu-es",
       "jp-tok",
       "us-east",
-      "ca-tor",
       "ca-mon",
       "eu-de",
       "eu-gb",
       "us-south",
-      "au-syd",
-      "in-che",
-      "jp-osa"
+      "br-sao",
+      "jp-osa",
+      "ca-tor",
+      "au-syd"
     ],
     "pricing_tags": [
       "paid",
@@ -244600,7 +244600,7 @@
   {
     "id": "b6049020-80f4-11eb-a0f7-e35ec9b4054f",
     "_id": "b6049020-80f4-11eb-a0f7-e35ec9b4054f",
-    "_rev": "556-e0ba171678211ce3d233e36009149ada",
+    "_rev": "559-91e3195b316048b3b052f01b79095082",
     "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::service:b6049020-80f4-11eb-a0f7-e35ec9b4054f",
     "name": "quantum-computing",
     "kind": "service",
@@ -244682,7 +244682,7 @@
       "name": "IBM"
     },
     "created": "2021-11-02T16:37:00.323Z",
-    "updated": "2026-11-25T04:47:20.567449141-05:00",
+    "updated": "2026-12-01T07:56:04.604734534-05:00",
     "complete": true,
     "url": "https://globalcatalog.cloud.ibm.com/api/v1/b6049020-80f4-11eb-a0f7-e35ec9b4054f?complete=true",
     "images": {
@@ -245106,7 +245106,7 @@
       {
         "id": "850b21a7-71de-4e53-9441-1abdd202f35d",
         "_id": "850b21a7-71de-4e53-9441-1abdd202f35d",
-        "_rev": "42-f2f4188556d5af40cc931602916ec555",
+        "_rev": "44-d442636b1eede6ac875eeb4b6491a9e3",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:850b21a7-71de-4e53-9441-1abdd202f35d",
         "name": "open",
         "kind": "plan",
@@ -245174,7 +245174,7 @@
           "name": "IBM"
         },
         "created": "2025-02-13T13:07:57.02203347-05:00",
-        "updated": "2026-11-02T15:56:56.124543522-05:00",
+        "updated": "2026-12-01T07:54:23.822470238-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/850b21a7-71de-4e53-9441-1abdd202f35d?complete=true",
         "images": {
@@ -245255,7 +245255,7 @@
       {
         "id": "5304b575-3cff-4455-90dc-ae4367762093",
         "_id": "5304b575-3cff-4455-90dc-ae4367762093",
-        "_rev": "133-29aabb62c1c27090037843c4cea97d79",
+        "_rev": "135-603981e1bd2bd7fb8f3304a023f85360",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:5304b575-3cff-4455-90dc-ae4367762093",
         "name": "paygo-standard",
         "kind": "plan",
@@ -245325,7 +245325,7 @@
           "name": "IBM"
         },
         "created": "2022-04-08T07:20:27.307Z",
-        "updated": "2026-11-02T15:56:56.095195139-05:00",
+        "updated": "2026-12-01T07:54:23.822577401-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/5304b575-3cff-4455-90dc-ae4367762093?complete=true",
         "images": {
@@ -257599,12 +257599,12 @@
       "watson"
     ],
     "geo_tags": [
-      "us-south",
       "us-east",
       "au-syd",
       "eu-de",
       "eu-gb",
-      "jp-tok"
+      "jp-tok",
+      "us-south"
     ],
     "pricing_tags": [
       "free",
@@ -295029,7 +295029,7 @@
   {
     "id": "11530fa0-1776-11ee-93f6-1d4066e6a409",
     "_id": "11530fa0-1776-11ee-93f6-1d4066e6a409",
-    "_rev": "106-770f744f4dda3e0bf4de576e82e1f4d2",
+    "_rev": "107-534a87b1a56850e1831c4c1751622e39",
     "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::service:11530fa0-1776-11ee-93f6-1d4066e6a409",
     "name": "code-assistant",
     "kind": "service",
@@ -295102,7 +295102,7 @@
       "name": "IBM"
     },
     "created": "2023-10-12T13:54:52.121783787-04:00",
-    "updated": "2026-07-29T05:48:02.523029082-04:00",
+    "updated": "2026-11-30T21:24:54.049262167-05:00",
     "complete": true,
     "url": "https://globalcatalog.cloud.ibm.com/api/v1/11530fa0-1776-11ee-93f6-1d4066e6a409?complete=true",
     "images": {
@@ -297737,12 +297737,12 @@
       "watson"
     ],
     "geo_tags": [
+      "eu-de",
       "eu-gb",
       "us-south",
       "au-syd",
       "ca-tor",
-      "jp-tok",
-      "eu-de"
+      "jp-tok"
     ],
     "pricing_tags": [
       "free",
@@ -298668,12 +298668,12 @@
           "gc_migrate"
         ],
         "geo_tags": [
-          "au-syd",
-          "ca-tor",
-          "jp-tok",
           "eu-de",
           "eu-gb",
-          "us-south"
+          "us-south",
+          "au-syd",
+          "ca-tor",
+          "jp-tok"
         ],
         "pricing_tags": [
           "free",
@@ -302030,12 +302030,12 @@
       "wx"
     ],
     "geo_tags": [
+      "au-syd",
+      "ca-tor",
       "eu-de",
       "eu-gb",
       "jp-tok",
-      "us-south",
-      "au-syd",
-      "ca-tor"
+      "us-south"
     ],
     "pricing_tags": [
       "paid_only",
