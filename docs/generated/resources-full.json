@@ -7392,14 +7392,14 @@
       "us-south"
     ],
     "geo_tags": [
-      "us-south",
-      "au-syd",
       "br-sao",
       "ca-tor",
       "jp-tok",
       "eu-de",
       "us-east",
-      "eu-gb"
+      "eu-gb",
+      "us-south",
+      "au-syd"
     ],
     "pricing_tags": [
       "allow_internal_users",
@@ -10605,6 +10605,7 @@
       "us-south"
     ],
     "geo_tags": [
+      "eu-de",
       "jp-osa",
       "au-syd",
       "br-sao",
@@ -10612,8 +10613,7 @@
       "eu-gb",
       "jp-tok",
       "us-east",
-      "us-south",
-      "eu-de"
+      "us-south"
     ],
     "pricing_tags": [
       "paygo",
@@ -27116,7 +27116,7 @@
   {
     "id": "e687e558-849d-40cc-8043-cd8071f659e9",
     "_id": "e687e558-849d-40cc-8043-cd8071f659e9",
-    "_rev": "26-b1a405779324131343d77cc818ddcf6c",
+    "_rev": "27-df6ba17b4aba3777b9743c36ace8aaa8",
     "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::service:e687e558-849d-40cc-8043-cd8071f659e9",
     "name": "tsp-bus4i-system-copy-migrate-23-for-power-i",
     "kind": "service",
@@ -27165,7 +27165,7 @@
       "name": "T.S.P. - Gesellschaft fuer Informationssysteme mbH"
     },
     "created": "2023-06-15T14:54:09.136Z",
-    "updated": "2026-11-25T09:42:00.981292363-05:00",
+    "updated": "2026-12-02T10:25:57.960377841-05:00",
     "complete": true,
     "url": "https://globalcatalog.cloud.ibm.com/api/v1/e687e558-849d-40cc-8043-cd8071f659e9?complete=true",
     "images": {
@@ -27389,7 +27389,7 @@
         },
         "urls": {
           "doc_url": "https://wiki.bus4i.com/bin/view/Main/BUS4i/BUS4i%20System%20Copy",
-          "terms_url": "https://www.tsp-gis.de/downloads/conditions"
+          "terms_url": "https://wiki.bus4i.com/bin/view/Main/BUS4i/BUS4i%20Service%20Information"
         }
       },
       "pricing": {
@@ -46818,7 +46818,6 @@
       "vpc_private_endpoint"
     ],
     "geo_tags": [
-      "in-mum",
       "au-syd",
       "br-sao",
       "ca-tor",
@@ -46829,7 +46828,8 @@
       "jp-osa",
       "jp-tok",
       "us-east",
-      "us-south"
+      "us-south",
+      "in-mum"
     ],
     "pricing_tags": [
       "paid_only",
@@ -134334,6 +134334,7 @@
       "us-south"
     ],
     "geo_tags": [
+      "eu-de",
       "au-syd",
       "us-east",
       "eu-es",
@@ -134341,8 +134342,7 @@
       "eu-gb",
       "br-sao",
       "ca-tor",
-      "jp-tok",
-      "eu-de"
+      "jp-tok"
     ],
     "pricing_tags": [
       "paid",
@@ -139063,13 +139063,13 @@
       "us-south"
     ],
     "geo_tags": [
+      "br-sao",
+      "jp-tok",
+      "us-east",
       "au-syd",
       "eu-gb",
       "eu-de",
-      "us-south",
-      "br-sao",
-      "jp-tok",
-      "us-east"
+      "us-south"
     ],
     "pricing_tags": [
       "allow_internal_users",
@@ -168195,14 +168195,14 @@
       "us-south"
     ],
     "geo_tags": [
+      "us-south",
+      "eu-gb",
       "br-sao",
       "ca-tor",
       "eu-de",
       "eu-es",
       "jp-tok",
-      "us-east",
-      "us-south",
-      "eu-gb"
+      "us-east"
     ],
     "pricing_tags": [
       "allow_internal_users",
@@ -170695,14 +170695,14 @@
           "security"
         ],
         "geo_tags": [
-          "eu-gb",
           "br-sao",
           "ca-tor",
           "eu-de",
           "eu-es",
           "jp-tok",
           "us-east",
-          "us-south"
+          "us-south",
+          "eu-gb"
         ],
         "pricing_tags": [
           "allow_internal_users",
@@ -180044,19 +180044,19 @@
       "us-south"
     ],
     "geo_tags": [
-      "in-mum",
-      "ca-tor",
+      "in-che",
+      "jp-osa",
       "eu-es",
       "jp-tok",
       "us-east",
-      "ca-mon",
       "eu-de",
       "eu-gb",
       "us-south",
       "au-syd",
-      "br-sao",
-      "in-che",
-      "jp-osa"
+      "in-mum",
+      "ca-tor",
+      "ca-mon",
+      "br-sao"
     ],
     "pricing_tags": [
       "paid",
@@ -181907,6 +181907,7 @@
     "displayName": "KMIP for VMware",
     "imageUrl": "https://cloud.ibm.com/infrastructure/vmware-solutions/images/icons/KMIP.svg",
     "geo_tags": [],
+    "localSvgIcon": "/generated/icons/cf329950-0a3e-11e8-922e-f1366c6e1c83-kmipadapter.svg",
     "localPngIcon": "/generated/icons/cf329950-0a3e-11e8-922e-f1366c6e1c83-kmipadapter.png"
   },
   {
@@ -218007,7 +218008,6 @@
     "longDescription": "The world's best no-code Agentic platform. From RAG to multi-agent generative AI systems with native Governance.\n\nNeuralSeek completely automates Retrieval Augmented Generation (RAG) usecases, backed by business-friendly no-code agents.\n\nNeuralSeek's mAIstro platform lets business users quickly build complex LLM-backed processes with greater scalability than hardcoding in python, and without knowing any code.\n\nIndustry Leading Retrieval Augmented Generation\n\nStrong Corporate Controls, human in the loop.\n\nAutomatic Virtual Agent Builder\n\nAutomatically create & monitor conversations into leading Virtual Agent platforms.\n\nProtection from Prompt Injection and harmful content\n\nAutomatically cleanse and protect against malicious user input\n\nFull RAG Governance - Executive-level and SME dashboards to monitor answer generation, system performance, content insights and configuration churn\n\nIntegrated versioning controls\n\nCategory and Intent-level control \n\nSet confidence thresholds, custom responses and fallbacks per category.\n\nAutomatically prompt-tune LLM’s at the intent level\n\nAutomatic Content Cleansing\n\nPreprocess complex embedded tables\n\nCross-language / automatic Translation\n\nAnswer questions in languages other than the documentation\n\nCorporate Logging - Log all actions for corporate audit & compliance.\n\nAnswer Provenance & Hallucination detection / removal\n\nTrace answers directly to source documents\n\nSemantic Analysis helps users understand the confidence of answers \nand eliminate hallucination\n\nPII Detection / Removal\n\nFlag, Mask, Hide, or Delete PII on user input.\n\nDynamic Personalization\n\nLeverage SSO or user data to tailor responses specifically to users.\n\nIntegrate structured & unstructured data across endless sources. \n\nCreate scalable LLM-backed processes in seconds.\n\nGenerate files and documents, create synthetic data\n\nConnect to REST endpoints,  automatically send Email\n\n60+ prebuilt functions to snap together in limitless ways\n",
     "displayName": "NeuralSeek",
     "imageUrl": "https://console.neuralseek.com/images/ns-white.svg",
-    "localSvgIcon": "/generated/icons/d97bd0c3-a8e5-4f3d-b925-16380e039a9a.svg",
     "localPngIcon": "/generated/icons/d97bd0c3-a8e5-4f3d-b925-16380e039a9a.png"
   },
   {
@@ -218363,7 +218363,6 @@
     "longDescription": "At NeuralSeek, we understand that implementing AI-powered solutions requires expert guidance and support to achieve optimal results. Our comprehensive professional services team partners with you throughout your journey, providing end-to-end support for implementation, seamless integration with your existing systems, thorough team training, and ongoing technical assistance. Whether you're just getting started with NeuralSeek or looking to optimize your current deployment, our experienced consultants ensure you maximize the value of your investment while maintaining the highest standards of accuracy and performance. We're committed to helping your organization harness the full potential of AI-driven customer support solutions.\n\n\nOnce you provision an instance of our professional services, you will then be able to pre-purchase blocks of hours which are valid to be consumed for 1 year after purchase.",
     "displayName": "NeuralSeek Professional Services",
     "imageUrl": "https://console.neuralseek.com/images/ns-white.svg",
-    "localSvgIcon": "/generated/icons/266c5178-8d88-40a9-966f-ea9f775bab05.svg",
     "localPngIcon": "/generated/icons/266c5178-8d88-40a9-966f-ea9f775bab05.png"
   },
   {
@@ -235743,7 +235742,7 @@
   {
     "id": "7b2cdb0e-ad91-4fd7-97c0-5398874ec27b",
     "_id": "7b2cdb0e-ad91-4fd7-97c0-5398874ec27b",
-    "_rev": "60-29b53b859cf8e27933108028fb7c5825",
+    "_rev": "63-e95e753b795f3e75b363154b7a4fb1dd",
     "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::service:7b2cdb0e-ad91-4fd7-97c0-5398874ec27b",
     "name": "bus4i-system-copy-migrate-23-services-for-power-i",
     "kind": "service",
@@ -235784,7 +235783,7 @@
       "name": "T.S.P. - Gesellschaft fuer Informationssysteme mbH"
     },
     "created": "2024-04-19T12:17:56.641309273-04:00",
-    "updated": "2024-09-10T12:24:27.040256707-04:00",
+    "updated": "2026-12-02T10:25:02.84289352-05:00",
     "complete": true,
     "url": "https://globalcatalog.cloud.ibm.com/api/v1/7b2cdb0e-ad91-4fd7-97c0-5398874ec27b?complete=true",
     "images": {
@@ -235904,7 +235903,7 @@
         },
         "urls": {
           "doc_url": "https://wiki.bus4i.com/bin/view/Main/BUS4i/BUS4i%20Service%20Information",
-          "terms_url": "https://www.tsp-gis.de/downloads/conditions"
+          "terms_url": "https://wiki.bus4i.com/bin/view/Main/BUS4i/BUS4i%20Service%20Information"
         }
       },
       "pricing": {
@@ -236030,7 +236029,7 @@
   {
     "id": "9828699d-dda7-4022-839b-c8e1e8b7d9d8",
     "_id": "9828699d-dda7-4022-839b-c8e1e8b7d9d8",
-    "_rev": "55-8c2c3d47c70280f5138f51832d8fa49a",
+    "_rev": "56-5ab8e48a7d0eb7a68673dc6347c716d5",
     "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::service:9828699d-dda7-4022-839b-c8e1e8b7d9d8",
     "name": "bus4i-system-copy-migrate-while-active-for-power-i",
     "kind": "service",
@@ -236073,7 +236072,7 @@
       "name": "T.S.P. - Gesellschaft fuer Informationssysteme mbH"
     },
     "created": "2024-04-19T13:59:48.873703546-04:00",
-    "updated": "2024-09-10T12:26:18.112975139-04:00",
+    "updated": "2026-12-02T10:26:39.214301565-05:00",
     "complete": true,
     "url": "https://globalcatalog.cloud.ibm.com/api/v1/9828699d-dda7-4022-839b-c8e1e8b7d9d8?complete=true",
     "images": {
@@ -236194,7 +236193,7 @@
         },
         "urls": {
           "doc_url": "https://wiki.bus4i.com/bin/view/Main/BUS4i/BUS4i%20Service%20Information",
-          "terms_url": "https://www.tsp-gis.de/downloads/conditions"
+          "terms_url": "https://wiki.bus4i.com/bin/view/Main/BUS4i/BUS4i%20Service%20Information"
         }
       },
       "pricing": {
@@ -257487,12 +257486,12 @@
       "watson"
     ],
     "geo_tags": [
+      "us-east",
       "au-syd",
       "eu-de",
       "eu-gb",
       "jp-tok",
-      "us-south",
-      "us-east"
+      "us-south"
     ],
     "pricing_tags": [
       "free",
@@ -267817,12 +267816,12 @@
       "watson"
     ],
     "geo_tags": [
+      "us-east",
       "au-syd",
       "eu-de",
       "eu-gb",
       "jp-tok",
-      "us-south",
-      "us-east"
+      "us-south"
     ],
     "pricing_tags": [
       "free",
@@ -276998,6 +276997,7 @@
       "windows"
     ],
     "geo_tags": [
+      "au-syd-1",
       "au-syd",
       "au-syd-2",
       "au-syd-3",
@@ -277039,8 +277039,7 @@
       "us-south",
       "us-south-1",
       "us-south-2",
-      "us-south-3",
-      "au-syd-1"
+      "us-south-3"
     ],
     "pricing_tags": [
       "allow_internal_users",
@@ -297625,12 +297624,12 @@
       "watson"
     ],
     "geo_tags": [
+      "eu-gb",
+      "us-south",
       "au-syd",
       "ca-tor",
       "jp-tok",
-      "eu-de",
-      "eu-gb",
-      "us-south"
+      "eu-de"
     ],
     "pricing_tags": [
       "free",
@@ -310191,10 +310190,10 @@
           "iodine"
         ],
         "geo_tags": [
+          "eu-gb",
           "eu-de",
           "jp-tok",
-          "us-south",
-          "eu-gb"
+          "us-south"
         ],
         "pricing_tags": [
           "paid_only",
