@@ -571,14 +571,14 @@
       "us-south"
     ],
     "geo_tags": [
+      "us-south",
+      "au-syd",
       "br-sao",
       "ca-tor",
       "jp-tok",
       "eu-de",
       "us-east",
-      "eu-gb",
-      "us-south",
-      "au-syd"
+      "eu-gb"
     ],
     "pricing_tags": [
       "allow_internal_users",
@@ -3933,6 +3933,7 @@
       "vpc_private_endpoint"
     ],
     "geo_tags": [
+      "in-mum",
       "au-syd",
       "br-sao",
       "ca-tor",
@@ -3943,8 +3944,7 @@
       "jp-osa",
       "jp-tok",
       "us-east",
-      "us-south",
-      "in-mum"
+      "us-south"
     ],
     "pricing_tags": [
       "paid_only",
@@ -5951,7 +5951,6 @@
       "us-south"
     ],
     "geo_tags": [
-      "au-syd",
       "che01",
       "br-sao",
       "ca-mon",
@@ -5966,7 +5965,8 @@
       "par01",
       "satcon_wdc",
       "us-east",
-      "us-south"
+      "us-south",
+      "au-syd"
     ],
     "pricing_tags": [
       "paygo",
@@ -6380,15 +6380,15 @@
       "us-south"
     ],
     "geo_tags": [
+      "au-syd",
+      "us-east",
       "eu-es",
       "us-south",
       "eu-gb",
       "br-sao",
       "ca-tor",
       "jp-tok",
-      "eu-de",
-      "au-syd",
-      "us-east"
+      "eu-de"
     ],
     "pricing_tags": [
       "paid",
@@ -9565,37 +9565,20 @@
       "compute",
       "consulting_tab",
       "custom_kind_service",
-      "global",
       "ibm_third_party",
-      "paid",
-      "paid_only",
       "professional services",
-      "rc_compatible",
       "support_third_party"
-    ],
-    "geo_tags": [
-      "global"
-    ],
-    "pricing_tags": [
-      "paid",
-      "paid_only"
     ],
     "metadata": {
       "service": {},
       "ui": {}
     },
-    "plans": [
-      {
-        "id": "c216a334-3a36-438c-99f5-4a3fa106eb91",
-        "name": "professional-services",
-        "description": "Professional Services Consumption Unit",
-        "displayName": "professional-services"
-      }
-    ],
+    "plans": [],
     "description": "We can manage and migrate your IBM Cloud environment",
     "longDescription": "Heimr can manage and support your IBM Cloud environment.\nOur team is ready to build with our partners taylor made solution.",
     "displayName": "heimr.co - Cloud Professional Services",
     "imageUrl": "https://heimr.co/wp-content/uploads/2025/01/heimr.logo_.white_.v2_square.png",
+    "geo_tags": [],
     "localPngIcon": "/generated/icons/e8294950-6243-4f19-ad52-537270c5ceb5.png"
   },
   {
@@ -9689,14 +9672,14 @@
       "us-south"
     ],
     "geo_tags": [
-      "us-south",
-      "eu-gb",
       "br-sao",
       "ca-tor",
       "eu-de",
       "eu-es",
       "jp-tok",
-      "us-east"
+      "us-east",
+      "us-south",
+      "eu-gb"
     ],
     "pricing_tags": [
       "allow_internal_users",
@@ -10437,8 +10420,8 @@
       "us-south"
     ],
     "geo_tags": [
-      "in-che",
       "in-mum",
+      "ca-tor",
       "eu-es",
       "jp-tok",
       "us-east",
@@ -10446,10 +10429,10 @@
       "eu-de",
       "eu-gb",
       "us-south",
+      "au-syd",
       "br-sao",
-      "jp-osa",
-      "ca-tor",
-      "au-syd"
+      "in-che",
+      "jp-osa"
     ],
     "pricing_tags": [
       "paid",
@@ -10514,7 +10497,6 @@
     "displayName": "KMIP for VMware",
     "imageUrl": "https://cloud.ibm.com/infrastructure/vmware-solutions/images/icons/KMIP.svg",
     "geo_tags": [],
-    "localSvgIcon": "/generated/icons/cf329950-0a3e-11e8-922e-f1366c6e1c83-kmipadapter.svg",
     "localPngIcon": "/generated/icons/cf329950-0a3e-11e8-922e-f1366c6e1c83-kmipadapter.png"
   },
   {
@@ -17486,12 +17468,12 @@
       "watson"
     ],
     "geo_tags": [
-      "us-east",
       "au-syd",
       "eu-de",
       "eu-gb",
       "jp-tok",
-      "us-south"
+      "us-south",
+      "us-east"
     ],
     "pricing_tags": [
       "free",
@@ -18760,12 +18742,12 @@
       "watson"
     ],
     "geo_tags": [
-      "us-south",
-      "us-east",
       "au-syd",
       "eu-de",
       "eu-gb",
-      "jp-tok"
+      "jp-tok",
+      "us-south",
+      "us-east"
     ],
     "pricing_tags": [
       "free",
@@ -20132,7 +20114,6 @@
       "windows"
     ],
     "geo_tags": [
-      "au-syd-1",
       "au-syd",
       "au-syd-2",
       "au-syd-3",
@@ -20174,7 +20155,8 @@
       "us-south",
       "us-south-1",
       "us-south-2",
-      "us-south-3"
+      "us-south-3",
+      "au-syd-1"
     ],
     "pricing_tags": [
       "allow_internal_users",
@@ -21846,12 +21828,12 @@
       "watson"
     ],
     "geo_tags": [
-      "eu-de",
-      "eu-gb",
-      "us-south",
       "au-syd",
       "ca-tor",
-      "jp-tok"
+      "jp-tok",
+      "eu-de",
+      "eu-gb",
+      "us-south"
     ],
     "pricing_tags": [
       "free",

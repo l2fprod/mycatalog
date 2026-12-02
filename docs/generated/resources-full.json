@@ -7392,14 +7392,14 @@
       "us-south"
     ],
     "geo_tags": [
+      "us-south",
+      "au-syd",
       "br-sao",
       "ca-tor",
       "jp-tok",
       "eu-de",
       "us-east",
-      "eu-gb",
-      "us-south",
-      "au-syd"
+      "eu-gb"
     ],
     "pricing_tags": [
       "allow_internal_users",
@@ -46818,6 +46818,7 @@
       "vpc_private_endpoint"
     ],
     "geo_tags": [
+      "in-mum",
       "au-syd",
       "br-sao",
       "ca-tor",
@@ -46828,8 +46829,7 @@
       "jp-osa",
       "jp-tok",
       "us-east",
-      "us-south",
-      "in-mum"
+      "us-south"
     ],
     "pricing_tags": [
       "paid_only",
@@ -64407,7 +64407,7 @@
   {
     "id": "59b735ee-5938-4ebd-a6b2-541aef2d1f68",
     "_id": "59b735ee-5938-4ebd-a6b2-541aef2d1f68",
-    "_rev": "100-3ee8c1aa4807975c5f064e881a1fadc3",
+    "_rev": "101-9781d7a1af5581ce7b399e595bf4f611",
     "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::service:59b735ee-5938-4ebd-a6b2-541aef2d1f68",
     "name": "continuous-delivery",
     "kind": "service",
@@ -64508,7 +64508,7 @@
       "name": "IBM"
     },
     "created": "2016-09-21T15:46:54Z",
-    "updated": "2026-11-30T13:11:03.651021552-05:00",
+    "updated": "2026-12-01T11:32:46.595111982-05:00",
     "complete": true,
     "url": "https://globalcatalog.cloud.ibm.com/api/v1/59b735ee-5938-4ebd-a6b2-541aef2d1f68?complete=true",
     "images": {
@@ -64932,7 +64932,7 @@
       {
         "id": "a35fb0e9-4fc2-400e-8161-49078e5af632",
         "_id": "a35fb0e9-4fc2-400e-8161-49078e5af632",
-        "_rev": "111-4ec967a95d17629769e355a90ebc06d8",
+        "_rev": "112-3a80a227dc5740a789a499e84b8f9887",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:a35fb0e9-4fc2-400e-8161-49078e5af632",
         "name": "lite",
         "kind": "plan",
@@ -65018,7 +65018,7 @@
           "name": "IBM"
         },
         "created": "2017-09-30T13:01:18Z",
-        "updated": "2026-11-30T13:11:02.090100055-05:00",
+        "updated": "2026-12-01T11:32:45.827153949-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/a35fb0e9-4fc2-400e-8161-49078e5af632?complete=true",
         "images": {
@@ -65243,7 +65243,7 @@
       {
         "id": "9ca4dc64-bc7b-4aba-9c1c-8bbf30ff127e",
         "_id": "9ca4dc64-bc7b-4aba-9c1c-8bbf30ff127e",
-        "_rev": "80-619e3fbd4ea81542c7e6456fc48ce50b",
+        "_rev": "81-752018336111a233bf5bfc42ac1637e4",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:9ca4dc64-bc7b-4aba-9c1c-8bbf30ff127e",
         "name": "professional",
         "kind": "plan",
@@ -65328,7 +65328,7 @@
           "name": "IBM"
         },
         "created": "2017-09-30T13:01:18Z",
-        "updated": "2026-11-30T13:12:34.282806052-05:00",
+        "updated": "2026-12-01T11:32:46.117935059-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/9ca4dc64-bc7b-4aba-9c1c-8bbf30ff127e?complete=true",
         "images": {
@@ -115071,7 +115071,6 @@
       "us-south"
     ],
     "geo_tags": [
-      "au-syd",
       "che01",
       "br-sao",
       "ca-mon",
@@ -115086,7 +115085,8 @@
       "par01",
       "satcon_wdc",
       "us-east",
-      "us-south"
+      "us-south",
+      "au-syd"
     ],
     "pricing_tags": [
       "paygo",
@@ -134334,15 +134334,15 @@
       "us-south"
     ],
     "geo_tags": [
+      "au-syd",
+      "us-east",
       "eu-es",
       "us-south",
       "eu-gb",
       "br-sao",
       "ca-tor",
       "jp-tok",
-      "eu-de",
-      "au-syd",
-      "us-east"
+      "eu-de"
     ],
     "pricing_tags": [
       "paid",
@@ -167585,7 +167585,7 @@
   {
     "id": "e8294950-6243-4f19-ad52-537270c5ceb5",
     "_id": "e8294950-6243-4f19-ad52-537270c5ceb5",
-    "_rev": "50-40434fa426cd7f3b46d56b17b34dd32d",
+    "_rev": "51-c34fcfbbe3c8650a97a9eeab76184d4b",
     "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::service:e8294950-6243-4f19-ad52-537270c5ceb5",
     "name": "heimr-cps01",
     "kind": "service",
@@ -167603,33 +167603,22 @@
       "compute",
       "consulting_tab",
       "custom_kind_service",
-      "global",
       "ibm_third_party",
-      "paid",
-      "paid_only",
       "professional services",
-      "rc_compatible",
       "support_third_party"
-    ],
-    "geo_tags": [
-      "global"
-    ],
-    "pricing_tags": [
-      "paid",
-      "paid_only"
     ],
     "provider": {
       "name": "HEIMR"
     },
     "created": "2025-05-28T08:50:28.286404959-04:00",
-    "updated": "2025-09-05T12:47:50.258622279-04:00",
+    "updated": "2026-12-01T08:07:02.646907564-05:00",
     "complete": true,
     "url": "https://globalcatalog.cloud.ibm.com/api/v1/e8294950-6243-4f19-ad52-537270c5ceb5?complete=true",
     "images": {
       "image": "https://heimr.co/wp-content/uploads/2025/01/heimr.logo_.white_.v2_square.png"
     },
     "metadata": {
-      "rc_compatible": true,
+      "rc_compatible": false,
       "other": {
         "PC": {
           "onboardingOfferingId": "abefbb32ebaa4583adc77881090a63e1:o:13d76741-85d1-4cd6-a110-35963b8b8b6d",
@@ -167686,7 +167675,7 @@
         "iam_compatible": false,
         "unique_api_key": false,
         "rc_provisionable": true,
-        "bindable": true,
+        "bindable": false,
         "async_provisioning_supported": false,
         "async_unprovisioning_supported": false,
         "user_defined_service": null,
@@ -167837,112 +167826,12 @@
     "visibility": {
       "restrictions": "public"
     },
-    "plans": [
-      {
-        "id": "c216a334-3a36-438c-99f5-4a3fa106eb91",
-        "_id": "c216a334-3a36-438c-99f5-4a3fa106eb91",
-        "_rev": "10-23e2d4b40c099f70c2327695007a492b",
-        "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:c216a334-3a36-438c-99f5-4a3fa106eb91",
-        "name": "professional-services",
-        "kind": "plan",
-        "overview_ui": {
-          "en": {
-            "display_name": "professional-services",
-            "long_description": "Professional Services Consumption Unit",
-            "description": "Professional Services Consumption Unit"
-          }
-        },
-        "parent_id": "e8294950-6243-4f19-ad52-537270c5ceb5",
-        "children_url": "https://globalcatalog.cloud.ibm.com/api/v1/c216a334-3a36-438c-99f5-4a3fa106eb91/%2A",
-        "parent_url": "https://globalcatalog.cloud.ibm.com/api/v1/e8294950-6243-4f19-ad52-537270c5ceb5",
-        "disabled": false,
-        "active": true,
-        "tags": [
-          "compute",
-          "ibm_third_party",
-          "consulting_tab",
-          "consulting_tab",
-          "consulting_tab",
-          "professional services"
-        ],
-        "geo_tags": [
-          "global"
-        ],
-        "pricing_tags": [
-          "paid",
-          "paid_only"
-        ],
-        "provider": {
-          "name": "HEIMR"
-        },
-        "created": "2025-05-28T10:33:09.891219441-04:00",
-        "updated": "2025-09-05T12:47:50.216861893-04:00",
-        "complete": true,
-        "url": "https://globalcatalog.cloud.ibm.com/api/v1/c216a334-3a36-438c-99f5-4a3fa106eb91?complete=true",
-        "metadata": {
-          "rc_compatible": true,
-          "service": {
-            "type": "",
-            "iam_compatible": false,
-            "unique_api_key": false,
-            "rc_provisionable": true,
-            "bindable": true,
-            "async_provisioning_supported": false,
-            "async_unprovisioning_supported": false,
-            "user_defined_service": null,
-            "extension": null,
-            "plan_updateable": false,
-            "state": "",
-            "service_check_enabled": false,
-            "test_check_interval": 0,
-            "service_key_supported": true,
-            "custom_create_page_hybrid_enabled": false,
-            "parameters": null
-          },
-          "plan": {
-            "bindable": false,
-            "reservable": false,
-            "allow_internal_users": false,
-            "async_provisioning_supported": false,
-            "async_unprovisioning_supported": false,
-            "test_check_interval": 0,
-            "single_scope_instance": "",
-            "service_check_enabled": false,
-            "provision_type": "ibm_cloud"
-          },
-          "ui": {
-            "strings": {
-              "en": {
-                "bullets": [
-                  {
-                    "description": "Cloud Migration Specialist"
-                  }
-                ]
-              }
-            }
-          },
-          "pricing": {
-            "origin": "pricing_catalog",
-            "type": "paid",
-            "url": "https://globalcatalog.cloud.ibm.com/api/v1/c216a334-3a36-438c-99f5-4a3fa106eb91/pricing",
-            "starting_price": {},
-            "metrics": null,
-            "sales_avenue": [
-              "catalog"
-            ]
-          }
-        },
-        "visibility": {
-          "restrictions": "public"
-        },
-        "description": "Professional Services Consumption Unit",
-        "displayName": "professional-services"
-      }
-    ],
+    "plans": [],
     "description": "We can manage and migrate your IBM Cloud environment",
     "longDescription": "Heimr can manage and support your IBM Cloud environment.\nOur team is ready to build with our partners taylor made solution.",
     "displayName": "heimr.co - Cloud Professional Services",
     "imageUrl": "https://heimr.co/wp-content/uploads/2025/01/heimr.logo_.white_.v2_square.png",
+    "geo_tags": [],
     "localPngIcon": "/generated/icons/e8294950-6243-4f19-ad52-537270c5ceb5.png"
   },
   {
@@ -168306,14 +168195,14 @@
       "us-south"
     ],
     "geo_tags": [
-      "us-south",
-      "eu-gb",
       "br-sao",
       "ca-tor",
       "eu-de",
       "eu-es",
       "jp-tok",
-      "us-east"
+      "us-east",
+      "us-south",
+      "eu-gb"
     ],
     "pricing_tags": [
       "allow_internal_users",
@@ -170806,14 +170695,14 @@
           "security"
         ],
         "geo_tags": [
+          "eu-gb",
           "br-sao",
           "ca-tor",
           "eu-de",
           "eu-es",
           "jp-tok",
           "us-east",
-          "us-south",
-          "eu-gb"
+          "us-south"
         ],
         "pricing_tags": [
           "allow_internal_users",
@@ -180155,8 +180044,8 @@
       "us-south"
     ],
     "geo_tags": [
-      "in-che",
       "in-mum",
+      "ca-tor",
       "eu-es",
       "jp-tok",
       "us-east",
@@ -180164,10 +180053,10 @@
       "eu-de",
       "eu-gb",
       "us-south",
+      "au-syd",
       "br-sao",
-      "jp-osa",
-      "ca-tor",
-      "au-syd"
+      "in-che",
+      "jp-osa"
     ],
     "pricing_tags": [
       "paid",
@@ -182018,7 +181907,6 @@
     "displayName": "KMIP for VMware",
     "imageUrl": "https://cloud.ibm.com/infrastructure/vmware-solutions/images/icons/KMIP.svg",
     "geo_tags": [],
-    "localSvgIcon": "/generated/icons/cf329950-0a3e-11e8-922e-f1366c6e1c83-kmipadapter.svg",
     "localPngIcon": "/generated/icons/cf329950-0a3e-11e8-922e-f1366c6e1c83-kmipadapter.png"
   },
   {
@@ -257599,12 +257487,12 @@
       "watson"
     ],
     "geo_tags": [
-      "us-east",
       "au-syd",
       "eu-de",
       "eu-gb",
       "jp-tok",
-      "us-south"
+      "us-south",
+      "us-east"
     ],
     "pricing_tags": [
       "free",
@@ -267929,12 +267817,12 @@
       "watson"
     ],
     "geo_tags": [
-      "us-south",
-      "us-east",
       "au-syd",
       "eu-de",
       "eu-gb",
-      "jp-tok"
+      "jp-tok",
+      "us-south",
+      "us-east"
     ],
     "pricing_tags": [
       "free",
@@ -269322,7 +269210,7 @@
   {
     "id": "e512e5f0-64fb-11e8-9c23-830c05b8b729",
     "_id": "e512e5f0-64fb-11e8-9c23-830c05b8b729",
-    "_rev": "135-4236d24f775671c6fa146b01e7926127",
+    "_rev": "136-c46c0b16e9a40b95d1aa65f394583be4",
     "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::service:e512e5f0-64fb-11e8-9c23-830c05b8b729",
     "name": "toolchain",
     "kind": "service",
@@ -269419,7 +269307,7 @@
       "name": "IBM"
     },
     "created": "2018-07-16T17:32:05.23Z",
-    "updated": "2026-11-30T13:10:31.616398024-05:00",
+    "updated": "2026-12-01T11:30:15.343175864-05:00",
     "complete": true,
     "url": "https://globalcatalog.cloud.ibm.com/api/v1/e512e5f0-64fb-11e8-9c23-830c05b8b729?complete=true",
     "images": {
@@ -269559,7 +269447,7 @@
       {
         "id": "0423673d-a54f-46e6-bcfb-1d739c77c94a",
         "_id": "0423673d-a54f-46e6-bcfb-1d739c77c94a",
-        "_rev": "98-13e93e044539e592dc9301282d5e9aa8",
+        "_rev": "99-43f3185398c72ae31060848d0147e4de",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:0423673d-a54f-46e6-bcfb-1d739c77c94a",
         "name": "lite",
         "kind": "plan",
@@ -269643,7 +269531,7 @@
           "name": "IBM"
         },
         "created": "2018-07-16T18:05:59.541Z",
-        "updated": "2026-11-30T13:10:31.685416141-05:00",
+        "updated": "2026-12-01T11:30:15.34243547-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/0423673d-a54f-46e6-bcfb-1d739c77c94a?complete=true",
         "images": {
@@ -277110,7 +276998,6 @@
       "windows"
     ],
     "geo_tags": [
-      "au-syd-1",
       "au-syd",
       "au-syd-2",
       "au-syd-3",
@@ -277152,7 +277039,8 @@
       "us-south",
       "us-south-1",
       "us-south-2",
-      "us-south-3"
+      "us-south-3",
+      "au-syd-1"
     ],
     "pricing_tags": [
       "allow_internal_users",
@@ -297737,12 +297625,12 @@
       "watson"
     ],
     "geo_tags": [
-      "eu-de",
-      "eu-gb",
-      "us-south",
       "au-syd",
       "ca-tor",
-      "jp-tok"
+      "jp-tok",
+      "eu-de",
+      "eu-gb",
+      "us-south"
     ],
     "pricing_tags": [
       "free",
@@ -298668,12 +298556,12 @@
           "gc_migrate"
         ],
         "geo_tags": [
-          "eu-de",
-          "eu-gb",
-          "us-south",
           "au-syd",
           "ca-tor",
-          "jp-tok"
+          "jp-tok",
+          "eu-de",
+          "eu-gb",
+          "us-south"
         ],
         "pricing_tags": [
           "free",
