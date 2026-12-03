@@ -571,14 +571,14 @@
       "us-south"
     ],
     "geo_tags": [
+      "us-south",
+      "au-syd",
       "br-sao",
       "ca-tor",
       "jp-tok",
       "eu-de",
       "us-east",
-      "eu-gb",
-      "us-south",
-      "au-syd"
+      "eu-gb"
     ],
     "pricing_tags": [
       "allow_internal_users",
@@ -745,7 +745,6 @@
       "us-south"
     ],
     "geo_tags": [
-      "eu-de",
       "jp-osa",
       "au-syd",
       "br-sao",
@@ -753,7 +752,8 @@
       "eu-gb",
       "jp-tok",
       "us-east",
-      "us-south"
+      "us-south",
+      "eu-de"
     ],
     "pricing_tags": [
       "paygo",
@@ -2698,7 +2698,6 @@
       "eu-de",
       "eu-es",
       "eu-gb",
-      "free",
       "fs cloud",
       "fs_ready",
       "fss",
@@ -2736,8 +2735,7 @@
     "pricing_tags": [
       "allow_internal_users",
       "paid",
-      "paid_only",
-      "free"
+      "paid_only"
     ],
     "metadata": {
       "service": {},
@@ -6380,15 +6378,15 @@
       "us-south"
     ],
     "geo_tags": [
+      "br-sao",
+      "ca-tor",
+      "jp-tok",
       "eu-de",
       "au-syd",
       "us-east",
       "eu-es",
       "us-south",
-      "eu-gb",
-      "br-sao",
-      "ca-tor",
-      "jp-tok"
+      "eu-gb"
     ],
     "pricing_tags": [
       "paid",
@@ -6994,7 +6992,6 @@
       "directlink",
       "financial services",
       "financial services validated",
-      "free",
       "fs cloud",
       "fs_ready",
       "fss",
@@ -7010,7 +7007,6 @@
     ],
     "pricing_tags": [
       "allow_internal_users",
-      "free",
       "paid"
     ],
     "metadata": {
@@ -10420,19 +10416,19 @@
       "us-south"
     ],
     "geo_tags": [
-      "in-che",
-      "jp-osa",
       "eu-es",
       "jp-tok",
       "us-east",
       "eu-de",
       "eu-gb",
       "us-south",
-      "au-syd",
-      "in-mum",
+      "in-che",
       "ca-tor",
       "ca-mon",
-      "br-sao"
+      "au-syd",
+      "br-sao",
+      "jp-osa",
+      "in-mum"
     ],
     "pricing_tags": [
       "paid",
@@ -10628,7 +10624,6 @@
       "fra02",
       "fra04",
       "fra05",
-      "free",
       "hipaa",
       "iam_compatible",
       "ibm_created",
@@ -10720,8 +10715,7 @@
     "pricing_tags": [
       "paid",
       "paid_only",
-      "allow_internal_users",
-      "free"
+      "allow_internal_users"
     ],
     "metadata": {
       "service": {},
@@ -12942,6 +12936,7 @@
     "longDescription": "The world's best no-code Agentic platform. From RAG to multi-agent generative AI systems with native Governance.\n\nNeuralSeek completely automates Retrieval Augmented Generation (RAG) usecases, backed by business-friendly no-code agents.\n\nNeuralSeek's mAIstro platform lets business users quickly build complex LLM-backed processes with greater scalability than hardcoding in python, and without knowing any code.\n\nIndustry Leading Retrieval Augmented Generation\n\nStrong Corporate Controls, human in the loop.\n\nAutomatic Virtual Agent Builder\n\nAutomatically create & monitor conversations into leading Virtual Agent platforms.\n\nProtection from Prompt Injection and harmful content\n\nAutomatically cleanse and protect against malicious user input\n\nFull RAG Governance - Executive-level and SME dashboards to monitor answer generation, system performance, content insights and configuration churn\n\nIntegrated versioning controls\n\nCategory and Intent-level control \n\nSet confidence thresholds, custom responses and fallbacks per category.\n\nAutomatically prompt-tune LLM’s at the intent level\n\nAutomatic Content Cleansing\n\nPreprocess complex embedded tables\n\nCross-language / automatic Translation\n\nAnswer questions in languages other than the documentation\n\nCorporate Logging - Log all actions for corporate audit & compliance.\n\nAnswer Provenance & Hallucination detection / removal\n\nTrace answers directly to source documents\n\nSemantic Analysis helps users understand the confidence of answers \nand eliminate hallucination\n\nPII Detection / Removal\n\nFlag, Mask, Hide, or Delete PII on user input.\n\nDynamic Personalization\n\nLeverage SSO or user data to tailor responses specifically to users.\n\nIntegrate structured & unstructured data across endless sources. \n\nCreate scalable LLM-backed processes in seconds.\n\nGenerate files and documents, create synthetic data\n\nConnect to REST endpoints,  automatically send Email\n\n60+ prebuilt functions to snap together in limitless ways\n",
     "displayName": "NeuralSeek",
     "imageUrl": "https://console.neuralseek.com/images/ns-white.svg",
+    "localSvgIcon": "/generated/icons/d97bd0c3-a8e5-4f3d-b925-16380e039a9a.svg",
     "localPngIcon": "/generated/icons/d97bd0c3-a8e5-4f3d-b925-16380e039a9a.png"
   },
   {
@@ -12992,6 +12987,7 @@
     "longDescription": "At NeuralSeek, we understand that implementing AI-powered solutions requires expert guidance and support to achieve optimal results. Our comprehensive professional services team partners with you throughout your journey, providing end-to-end support for implementation, seamless integration with your existing systems, thorough team training, and ongoing technical assistance. Whether you're just getting started with NeuralSeek or looking to optimize your current deployment, our experienced consultants ensure you maximize the value of your investment while maintaining the highest standards of accuracy and performance. We're committed to helping your organization harness the full potential of AI-driven customer support solutions.\n\n\nOnce you provision an instance of our professional services, you will then be able to pre-purchase blocks of hours which are valid to be consumed for 1 year after purchase.",
     "displayName": "NeuralSeek Professional Services",
     "imageUrl": "https://console.neuralseek.com/images/ns-white.svg",
+    "localSvgIcon": "/generated/icons/266c5178-8d88-40a9-966f-ea9f775bab05.svg",
     "localPngIcon": "/generated/icons/266c5178-8d88-40a9-966f-ea9f775bab05.png"
   },
   {
@@ -16018,29 +16014,19 @@
     "kind": "service",
     "tags": [
       "compute",
-      "allow_internal_users",
       "apidocs_enabled",
       "cbr_enabled",
       "custom_kind_service",
       "eu access support",
-      "free",
       "fs_ready",
       "ibm_created",
       "ibm-release",
       "odf",
       "pci",
-      "rc_compatible",
-      "service_endpoint_supported",
       "support_ibm",
-      "virtualservers",
-      "vpc_private_endpoint"
-    ],
-    "pricing_tags": [
-      "free",
-      "allow_internal_users"
+      "virtualservers"
     ],
     "metadata": {
-      "service": {},
       "ui": {}
     },
     "plans": [],
@@ -18741,12 +18727,12 @@
       "watson"
     ],
     "geo_tags": [
-      "us-east",
       "au-syd",
       "eu-de",
       "eu-gb",
       "jp-tok",
-      "us-south"
+      "us-south",
+      "us-east"
     ],
     "pricing_tags": [
       "free",
@@ -21827,12 +21813,12 @@
       "watson"
     ],
     "geo_tags": [
+      "jp-tok",
+      "eu-de",
       "eu-gb",
       "us-south",
       "au-syd",
-      "ca-tor",
-      "jp-tok",
-      "eu-de"
+      "ca-tor"
     ],
     "pricing_tags": [
       "free",
@@ -22171,12 +22157,12 @@
       "watsonx"
     ],
     "geo_tags": [
-      "eu-gb",
       "au-syd",
       "ca-tor",
       "eu-de",
       "jp-tok",
-      "us-south"
+      "us-south",
+      "eu-gb"
     ],
     "pricing_tags": [
       "paid_only",

@@ -7392,14 +7392,14 @@
       "us-south"
     ],
     "geo_tags": [
+      "us-south",
+      "au-syd",
       "br-sao",
       "ca-tor",
       "jp-tok",
       "eu-de",
       "us-east",
-      "eu-gb",
-      "us-south",
-      "au-syd"
+      "eu-gb"
     ],
     "pricing_tags": [
       "allow_internal_users",
@@ -10605,7 +10605,6 @@
       "us-south"
     ],
     "geo_tags": [
-      "eu-de",
       "jp-osa",
       "au-syd",
       "br-sao",
@@ -10613,7 +10612,8 @@
       "eu-gb",
       "jp-tok",
       "us-east",
-      "us-south"
+      "us-south",
+      "eu-de"
     ],
     "pricing_tags": [
       "paygo",
@@ -14548,7 +14548,7 @@
   {
     "id": "is.bare-metal-server",
     "_id": "is.bare-metal-server",
-    "_rev": "40-a17ab522f4e2341f5f67e027f0cf1bef",
+    "_rev": "41-575333527946f6fd9c1142aeffb4886e",
     "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::service:is.bare-metal-server",
     "name": "is.bare-metal-server",
     "kind": "service",
@@ -14677,7 +14677,7 @@
       "name": "IBM"
     },
     "created": "2021-07-08T15:58:04.408Z",
-    "updated": "2026-11-20T15:43:14.173983787-05:00",
+    "updated": "2026-12-02T16:34:02.027250316-05:00",
     "complete": true,
     "url": "https://globalcatalog.cloud.ibm.com/api/v1/is.bare-metal-server?complete=true",
     "images": {
@@ -14787,7 +14787,7 @@
       {
         "id": "48550e3d-752b-4a9b-ae13-abe67194054a",
         "_id": "48550e3d-752b-4a9b-ae13-abe67194054a",
-        "_rev": "3-55ea21f30238e1924edb9f6b08188d6f",
+        "_rev": "4-32c92a5a06b451c6edf5155b11a5dc88",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:48550e3d-752b-4a9b-ae13-abe67194054a",
         "name": "bx2-metal-192x768",
         "kind": "plan",
@@ -14840,7 +14840,7 @@
           "name": "IBM"
         },
         "created": "2021-07-09T16:09:04.924Z",
-        "updated": "2024-09-11T09:47:48.955767922-04:00",
+        "updated": "2026-12-02T16:34:02.200649875-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/48550e3d-752b-4a9b-ae13-abe67194054a?complete=true",
         "images": {
@@ -14921,7 +14921,7 @@
       {
         "id": "8cb8366e-9e71-4ab0-b2ba-7eab6357b9ec",
         "_id": "8cb8366e-9e71-4ab0-b2ba-7eab6357b9ec",
-        "_rev": "14-1a91435efc909cf24acd41e289346b0c",
+        "_rev": "15-54acdd1ece1ab6a9f5177458d1e34181",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:8cb8366e-9e71-4ab0-b2ba-7eab6357b9ec",
         "name": "bx2-metal-96x384",
         "kind": "plan",
@@ -14989,7 +14989,7 @@
           "name": "IBM"
         },
         "created": "2022-01-05T17:41:10.301Z",
-        "updated": "2025-10-02T17:01:47.762089327-04:00",
+        "updated": "2026-12-02T16:34:02.200567024-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/8cb8366e-9e71-4ab0-b2ba-7eab6357b9ec?complete=true",
         "images": {
@@ -15070,7 +15070,7 @@
       {
         "id": "4e2e0cfc-07fd-46cd-8674-64495feec4fd",
         "_id": "4e2e0cfc-07fd-46cd-8674-64495feec4fd",
-        "_rev": "3-1c1f89319299a56041b449b3194fe4ec",
+        "_rev": "4-85e6e2602d1bf2da706da8467a5b3dc5",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:4e2e0cfc-07fd-46cd-8674-64495feec4fd",
         "name": "bx2d-metal-192x768",
         "kind": "plan",
@@ -15123,7 +15123,7 @@
           "name": "IBM"
         },
         "created": "2021-07-09T16:09:13.703Z",
-        "updated": "2024-09-11T09:47:42.887339618-04:00",
+        "updated": "2026-12-02T16:34:02.20058695-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/4e2e0cfc-07fd-46cd-8674-64495feec4fd?complete=true",
         "images": {
@@ -15204,7 +15204,7 @@
       {
         "id": "6d3bd9da-4a10-42da-a81e-4376c1eba525",
         "_id": "6d3bd9da-4a10-42da-a81e-4376c1eba525",
-        "_rev": "9-f0498560476b37270303693698fd8d64",
+        "_rev": "10-1fccb2f20cfd88136036f63394677476",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:6d3bd9da-4a10-42da-a81e-4376c1eba525",
         "name": "bx2d-metal-96x384",
         "kind": "plan",
@@ -15272,7 +15272,7 @@
           "name": "IBM"
         },
         "created": "2022-01-05T17:41:11.522Z",
-        "updated": "2025-01-14T09:46:35.767348647-05:00",
+        "updated": "2026-12-02T16:34:02.200628224-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/6d3bd9da-4a10-42da-a81e-4376c1eba525?complete=true",
         "images": {
@@ -15353,7 +15353,7 @@
       {
         "id": "25c0ba3b-d521-4068-925f-06527fcc7ac5",
         "_id": "25c0ba3b-d521-4068-925f-06527fcc7ac5",
-        "_rev": "4-7d3c0678596ffc55fa9d89065f63c7cb",
+        "_rev": "5-8f56107fe171d9fac86b35a7cff259e3",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:25c0ba3b-d521-4068-925f-06527fcc7ac5",
         "name": "bx3-metal-192x1024",
         "kind": "plan",
@@ -15398,7 +15398,7 @@
           "name": "IBM"
         },
         "created": "2026-09-02T14:26:35.899500366-04:00",
-        "updated": "2026-09-03T00:24:39.722214074-04:00",
+        "updated": "2026-12-02T16:34:02.200527764-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/25c0ba3b-d521-4068-925f-06527fcc7ac5?complete=true",
         "images": {
@@ -15482,7 +15482,7 @@
       {
         "id": "77e714e0-75cb-41e0-a1d3-d5e42899f49c",
         "_id": "77e714e0-75cb-41e0-a1d3-d5e42899f49c",
-        "_rev": "18-d3166c48e78329b5722f48426f2c1948",
+        "_rev": "19-94f60ea2c214c57e481eba28714c03ab",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:77e714e0-75cb-41e0-a1d3-d5e42899f49c",
         "name": "bx3-metal-48x256",
         "kind": "plan",
@@ -15572,7 +15572,7 @@
           "name": "IBM"
         },
         "created": "2024-03-14T09:47:11.645810971-04:00",
-        "updated": "2026-11-20T12:19:01.2841702-05:00",
+        "updated": "2026-12-02T16:34:02.200753399-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/77e714e0-75cb-41e0-a1d3-d5e42899f49c?complete=true",
         "images": {
@@ -15776,7 +15776,7 @@
       {
         "id": "a94a8072-5194-45ac-83fd-608d791d797e",
         "_id": "a94a8072-5194-45ac-83fd-608d791d797e",
-        "_rev": "11-e8d868fec2dd6423df0c7c4876de0f97",
+        "_rev": "12-758e0fc9b0cc3ef8722937d187f34e8e",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:a94a8072-5194-45ac-83fd-608d791d797e",
         "name": "bx3-metal-64x256",
         "kind": "plan",
@@ -15866,7 +15866,7 @@
           "name": "IBM"
         },
         "created": "2023-12-18T10:34:57.606523163-05:00",
-        "updated": "2026-11-20T12:19:12.123423542-05:00",
+        "updated": "2026-12-02T16:34:02.201068704-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/a94a8072-5194-45ac-83fd-608d791d797e?complete=true",
         "images": {
@@ -16070,7 +16070,7 @@
       {
         "id": "812b7c40-2807-4df0-bc6a-b3b89d0be2ec",
         "_id": "812b7c40-2807-4df0-bc6a-b3b89d0be2ec",
-        "_rev": "7-a2aaaa79385e381f280a7092d62d7155",
+        "_rev": "8-3f85cc08f99eab3e99b72b45e9310f60",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:812b7c40-2807-4df0-bc6a-b3b89d0be2ec",
         "name": "bx3d-metal-192x1024",
         "kind": "plan",
@@ -16112,7 +16112,7 @@
           "name": "IBM"
         },
         "created": "2024-06-10T15:55:56.03251704-04:00",
-        "updated": "2025-09-30T19:29:36.394499139-04:00",
+        "updated": "2026-12-02T16:34:02.201196867-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/812b7c40-2807-4df0-bc6a-b3b89d0be2ec?complete=true",
         "images": {
@@ -16196,7 +16196,7 @@
       {
         "id": "464b2156-029b-4dbc-92a4-474b6d5af419",
         "_id": "464b2156-029b-4dbc-92a4-474b6d5af419",
-        "_rev": "16-34cf9660ec69109d7fe1a317ae7ef863",
+        "_rev": "17-b69c681b8cfa799287ed75b73e91661c",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:464b2156-029b-4dbc-92a4-474b6d5af419",
         "name": "bx3d-metal-48x256",
         "kind": "plan",
@@ -16288,7 +16288,7 @@
           "name": "IBM"
         },
         "created": "2023-12-18T10:35:12.41375464-05:00",
-        "updated": "2026-11-20T15:41:06.611013728-05:00",
+        "updated": "2026-12-02T16:34:02.200888882-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/464b2156-029b-4dbc-92a4-474b6d5af419?complete=true",
         "images": {
@@ -16492,7 +16492,7 @@
       {
         "id": "ed6b99c9-d290-442e-a1a4-4f268b4135c9",
         "_id": "ed6b99c9-d290-442e-a1a4-4f268b4135c9",
-        "_rev": "15-0aa2968c73ea1dca284dfd3e0bcd0048",
+        "_rev": "16-fb1a4136e5c9384ecc2924f00024cb07",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:ed6b99c9-d290-442e-a1a4-4f268b4135c9",
         "name": "bx3d-metal-64x256",
         "kind": "plan",
@@ -16584,7 +16584,7 @@
           "name": "IBM"
         },
         "created": "2023-12-18T10:35:19.359389152-05:00",
-        "updated": "2026-11-20T15:41:24.081566479-05:00",
+        "updated": "2026-12-02T16:34:02.200966643-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/ed6b99c9-d290-442e-a1a4-4f268b4135c9?complete=true",
         "images": {
@@ -16788,7 +16788,7 @@
       {
         "id": "6aad4adf-4a93-4a7e-8ef5-a1809299e097",
         "_id": "6aad4adf-4a93-4a7e-8ef5-a1809299e097",
-        "_rev": "10-9d9508fa59df7171c2e849edfc314433",
+        "_rev": "11-bb8cad0c3e194bd4d8913631d2a9cf07",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:6aad4adf-4a93-4a7e-8ef5-a1809299e097",
         "name": "cx2-metal-96x192",
         "kind": "plan",
@@ -16852,7 +16852,7 @@
           "name": "IBM"
         },
         "created": "2022-03-02T18:56:28.677Z",
-        "updated": "2025-10-02T17:01:47.782601912-04:00",
+        "updated": "2026-12-02T16:34:02.201002443-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/6aad4adf-4a93-4a7e-8ef5-a1809299e097?complete=true",
         "images": {
@@ -16938,7 +16938,7 @@
       {
         "id": "7ada52c4-915b-4ca1-bbe2-c048c34d04f2",
         "_id": "7ada52c4-915b-4ca1-bbe2-c048c34d04f2",
-        "_rev": "6-58e696223cf3a3e1609a7f6607e6e948",
+        "_rev": "7-a35c5d479c89252e753115e1c41e2939",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:7ada52c4-915b-4ca1-bbe2-c048c34d04f2",
         "name": "cx2d-metal-96x192",
         "kind": "plan",
@@ -17002,7 +17002,7 @@
           "name": "IBM"
         },
         "created": "2022-03-02T18:56:33.557Z",
-        "updated": "2024-09-11T09:47:50.145425795-04:00",
+        "updated": "2026-12-02T16:34:02.200839531-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/7ada52c4-915b-4ca1-bbe2-c048c34d04f2?complete=true",
         "images": {
@@ -17088,7 +17088,7 @@
       {
         "id": "bdc8136d-7e67-49c3-858e-c38519e00462",
         "_id": "bdc8136d-7e67-49c3-858e-c38519e00462",
-        "_rev": "22-0bb7e1471a11787f4b05bd17baed2fde",
+        "_rev": "23-884f4ab5ce40e0b6bbf35dfd0e232b22",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:bdc8136d-7e67-49c3-858e-c38519e00462",
         "name": "cx3-metal-48x128",
         "kind": "plan",
@@ -17134,7 +17134,7 @@
           "name": "IBM"
         },
         "created": "2024-06-10T15:57:00.587538203-04:00",
-        "updated": "2026-04-16T14:47:13.646352386-04:00",
+        "updated": "2026-12-02T16:34:02.200931484-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/bdc8136d-7e67-49c3-858e-c38519e00462?complete=true",
         "images": {
@@ -17218,7 +17218,7 @@
       {
         "id": "2b7c56c1-e82e-4ec1-89bc-92577eeb83e2",
         "_id": "2b7c56c1-e82e-4ec1-89bc-92577eeb83e2",
-        "_rev": "22-714fb36043ecf0a401e638d2deac6462",
+        "_rev": "23-3588c36077f47d3154cc3565868df1e4",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:2b7c56c1-e82e-4ec1-89bc-92577eeb83e2",
         "name": "cx3-metal-64x128",
         "kind": "plan",
@@ -17264,7 +17264,7 @@
           "name": "IBM"
         },
         "created": "2024-06-10T15:56:58.694593172-04:00",
-        "updated": "2026-04-16T14:47:13.64602156-04:00",
+        "updated": "2026-12-02T16:34:02.201137394-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/2b7c56c1-e82e-4ec1-89bc-92577eeb83e2?complete=true",
         "images": {
@@ -17348,7 +17348,7 @@
       {
         "id": "a9af6a30-77aa-47f1-897e-cfccb4cfe25f",
         "_id": "a9af6a30-77aa-47f1-897e-cfccb4cfe25f",
-        "_rev": "5-9ce4c3df13196ae81a212438fe2223d1",
+        "_rev": "6-a99c630ecead77cc5789f3f3775aa2ed",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:a9af6a30-77aa-47f1-897e-cfccb4cfe25f",
         "name": "cx3d-metal-48x128",
         "kind": "plan",
@@ -17390,7 +17390,7 @@
           "name": "IBM"
         },
         "created": "2024-06-10T15:55:50.600458429-04:00",
-        "updated": "2024-09-11T09:47:45.379905876-04:00",
+        "updated": "2026-12-02T16:34:02.200927246-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/a9af6a30-77aa-47f1-897e-cfccb4cfe25f?complete=true",
         "images": {
@@ -17474,7 +17474,7 @@
       {
         "id": "cf77ff52-8995-499f-b217-32a105b35bac",
         "_id": "cf77ff52-8995-499f-b217-32a105b35bac",
-        "_rev": "5-a64702e718e8427e3de517cc15b34a25",
+        "_rev": "6-6f9e6b7bbd59d19fa1186ba91698534c",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:cf77ff52-8995-499f-b217-32a105b35bac",
         "name": "cx3d-metal-64x128",
         "kind": "plan",
@@ -17516,7 +17516,7 @@
           "name": "IBM"
         },
         "created": "2024-06-10T14:54:26.42809659-04:00",
-        "updated": "2024-09-11T09:47:52.67049712-04:00",
+        "updated": "2026-12-02T16:34:02.201157967-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/cf77ff52-8995-499f-b217-32a105b35bac?complete=true",
         "images": {
@@ -17600,7 +17600,7 @@
       {
         "id": "fe367b3d-7c71-4caa-a24d-41feb5a609ea",
         "_id": "fe367b3d-7c71-4caa-a24d-41feb5a609ea",
-        "_rev": "3-177baa740a8ee48c3841084754d97186",
+        "_rev": "4-f0dd93848164dc3b0246757686c440f0",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:fe367b3d-7c71-4caa-a24d-41feb5a609ea",
         "name": "cx3de-metal-96x512",
         "kind": "plan",
@@ -17642,7 +17642,7 @@
           "name": "IBM"
         },
         "created": "2026-07-18T10:59:36.9951765-04:00",
-        "updated": "2026-07-18T11:01:03.390575219-04:00",
+        "updated": "2026-12-02T16:34:02.20107525-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/fe367b3d-7c71-4caa-a24d-41feb5a609ea?complete=true",
         "images": {
@@ -17726,7 +17726,7 @@
       {
         "id": "7dc7b1d9-0388-428d-a7ac-e4b6037e9b87",
         "_id": "7dc7b1d9-0388-428d-a7ac-e4b6037e9b87",
-        "_rev": "10-952b9155a6c06a87b84a33c7dd9b5859",
+        "_rev": "11-9d9224de419e4b8cbf83d7f0b2367028",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:7dc7b1d9-0388-428d-a7ac-e4b6037e9b87",
         "name": "mx2-metal-96x768",
         "kind": "plan",
@@ -17790,7 +17790,7 @@
           "name": "IBM"
         },
         "created": "2022-01-05T17:41:13.271Z",
-        "updated": "2025-10-02T17:01:47.781601258-04:00",
+        "updated": "2026-12-02T16:34:02.227274108-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/7dc7b1d9-0388-428d-a7ac-e4b6037e9b87?complete=true",
         "images": {
@@ -17871,7 +17871,7 @@
       {
         "id": "066673e0-243e-4bec-83aa-7d9e55f9e2f5",
         "_id": "066673e0-243e-4bec-83aa-7d9e55f9e2f5",
-        "_rev": "6-4a928db14c78ed9e71cee0a43b0032b6",
+        "_rev": "7-19f26c1cf54b4921b35750410c8816c9",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:066673e0-243e-4bec-83aa-7d9e55f9e2f5",
         "name": "mx2d-metal-96x768",
         "kind": "plan",
@@ -17935,7 +17935,7 @@
           "name": "IBM"
         },
         "created": "2022-01-05T17:41:14.092Z",
-        "updated": "2024-09-11T09:47:22.60663977-04:00",
+        "updated": "2026-12-02T16:34:02.227336148-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/066673e0-243e-4bec-83aa-7d9e55f9e2f5?complete=true",
         "images": {
@@ -18016,7 +18016,7 @@
       {
         "id": "56fa3861-3155-4c8d-a392-1590a6049dea",
         "_id": "56fa3861-3155-4c8d-a392-1590a6049dea",
-        "_rev": "11-1221d15021e2c6d696888c70bb2352a7",
+        "_rev": "12-52b12fa2351a72f4fc5798d03dec9e03",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:56fa3861-3155-4c8d-a392-1590a6049dea",
         "name": "mx2de-metal-96x768",
         "kind": "plan",
@@ -18059,7 +18059,7 @@
           "name": "IBM"
         },
         "created": "2026-03-10T17:01:23.981708673-04:00",
-        "updated": "2026-04-07T18:15:17.092307559-04:00",
+        "updated": "2026-12-02T16:34:02.227672017-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/56fa3861-3155-4c8d-a392-1590a6049dea?complete=true",
         "images": {
@@ -18143,7 +18143,7 @@
       {
         "id": "fa1df8b3-7ffd-43b2-a4d1-61d5d0bc7636",
         "_id": "fa1df8b3-7ffd-43b2-a4d1-61d5d0bc7636",
-        "_rev": "5-5ad53b7ef26f45064c3e79e7b8eadbb4",
+        "_rev": "6-1b1a23bdaf94f7c9f8f88526a85784b5",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:fa1df8b3-7ffd-43b2-a4d1-61d5d0bc7636",
         "name": "mx3-metal-128x1024",
         "kind": "plan",
@@ -18185,7 +18185,7 @@
           "name": "IBM"
         },
         "created": "2026-07-24T13:17:28.554449712-04:00",
-        "updated": "2026-08-06T14:49:17.804975661-04:00",
+        "updated": "2026-12-02T16:34:02.227742364-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/fa1df8b3-7ffd-43b2-a4d1-61d5d0bc7636?complete=true",
         "images": {
@@ -18269,7 +18269,7 @@
       {
         "id": "5a3de409-5864-4f83-95bd-a417efaac70f",
         "_id": "5a3de409-5864-4f83-95bd-a417efaac70f",
-        "_rev": "48-182984e0f2d445f6704a373214b6a946",
+        "_rev": "53-efbc2e67b68bedee63a0f8359550e7ca",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:5a3de409-5864-4f83-95bd-a417efaac70f",
         "name": "mx3-metal-16x128",
         "kind": "plan",
@@ -18315,7 +18315,7 @@
           "name": "IBM"
         },
         "created": "2024-06-10T15:56:55.11861444-04:00",
-        "updated": "2026-10-15T17:21:47.148550002-04:00",
+        "updated": "2026-12-02T16:34:02.234717738-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/5a3de409-5864-4f83-95bd-a417efaac70f?complete=true",
         "images": {
@@ -18399,7 +18399,7 @@
       {
         "id": "208fcc66-266d-487e-9247-6d8246b45dac",
         "_id": "208fcc66-266d-487e-9247-6d8246b45dac",
-        "_rev": "8-93ed0fd75c38ee315f1a3f224f940886",
+        "_rev": "9-e6ae81897983ff903f493279a9e204d2",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:208fcc66-266d-487e-9247-6d8246b45dac",
         "name": "mx3-metal-48x512",
         "kind": "plan",
@@ -18442,7 +18442,7 @@
           "name": "IBM"
         },
         "created": "2024-06-10T15:57:04.41230017-04:00",
-        "updated": "2026-08-27T17:38:08.836189872-04:00",
+        "updated": "2026-12-02T16:34:02.23472459-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/208fcc66-266d-487e-9247-6d8246b45dac?complete=true",
         "images": {
@@ -18526,7 +18526,7 @@
       {
         "id": "eaaada63-e1be-4bc9-a088-cd13d70bd2d5",
         "_id": "eaaada63-e1be-4bc9-a088-cd13d70bd2d5",
-        "_rev": "7-cdc42724bce5640652cd2a07ba12331e",
+        "_rev": "8-03883116247698592f09ef1eab855de1",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:eaaada63-e1be-4bc9-a088-cd13d70bd2d5",
         "name": "mx3-metal-64x512",
         "kind": "plan",
@@ -18569,7 +18569,7 @@
           "name": "IBM"
         },
         "created": "2024-06-10T15:56:53.15434394-04:00",
-        "updated": "2026-08-27T17:43:59.914937202-04:00",
+        "updated": "2026-12-02T16:34:02.235344154-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/eaaada63-e1be-4bc9-a088-cd13d70bd2d5?complete=true",
         "images": {
@@ -18653,7 +18653,7 @@
       {
         "id": "e7b02469-196f-45a0-a05e-d0ab64ea05f2",
         "_id": "e7b02469-196f-45a0-a05e-d0ab64ea05f2",
-        "_rev": "5-6eda8e676f880355c2892fcf90db2c81",
+        "_rev": "6-e4ad13c51f794e5749ce7ffa72996a71",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:e7b02469-196f-45a0-a05e-d0ab64ea05f2",
         "name": "mx3-metal-96x1024",
         "kind": "plan",
@@ -18695,7 +18695,7 @@
           "name": "IBM"
         },
         "created": "2026-07-24T13:18:30.545597183-04:00",
-        "updated": "2026-08-06T14:49:19.218617754-04:00",
+        "updated": "2026-12-02T16:34:02.236255845-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/e7b02469-196f-45a0-a05e-d0ab64ea05f2?complete=true",
         "images": {
@@ -18779,7 +18779,7 @@
       {
         "id": "63be34a6-9a34-4a96-af0a-cf55243c03d2",
         "_id": "63be34a6-9a34-4a96-af0a-cf55243c03d2",
-        "_rev": "7-454a9ca2b32df58190c2a8f3f0430e58",
+        "_rev": "8-9f560aa8e7937dfd9d2c07af9909ad47",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:63be34a6-9a34-4a96-af0a-cf55243c03d2",
         "name": "mx3d-metal-128x1024",
         "kind": "plan",
@@ -18821,7 +18821,7 @@
           "name": "IBM"
         },
         "created": "2024-06-10T15:55:58.104680545-04:00",
-        "updated": "2025-09-30T19:29:36.993457427-04:00",
+        "updated": "2026-12-02T16:34:02.236914978-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/63be34a6-9a34-4a96-af0a-cf55243c03d2?complete=true",
         "images": {
@@ -18905,7 +18905,7 @@
       {
         "id": "4fe30a98-690a-4b20-8f64-de791f35d038",
         "_id": "4fe30a98-690a-4b20-8f64-de791f35d038",
-        "_rev": "5-c728e8dd87f5e46fd4faad3652c9e92f",
+        "_rev": "6-5558dde6bedf3ae7d0cf12b633538503",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:4fe30a98-690a-4b20-8f64-de791f35d038",
         "name": "mx3d-metal-16x128",
         "kind": "plan",
@@ -18947,7 +18947,7 @@
           "name": "IBM"
         },
         "created": "2024-06-10T15:56:00.117028479-04:00",
-        "updated": "2024-09-11T09:47:47.469597037-04:00",
+        "updated": "2026-12-02T16:34:02.243216686-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/4fe30a98-690a-4b20-8f64-de791f35d038?complete=true",
         "images": {
@@ -19031,7 +19031,7 @@
       {
         "id": "ded23616-e993-40e3-9935-68cfe3ad85ee",
         "_id": "ded23616-e993-40e3-9935-68cfe3ad85ee",
-        "_rev": "36-ee5783dfadbe19611891abd5de8ec061",
+        "_rev": "37-9d83310b6d73be8ad0f491f73fd96d83",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:ded23616-e993-40e3-9935-68cfe3ad85ee",
         "name": "mx3d-metal-192x2048",
         "kind": "plan",
@@ -19076,7 +19076,7 @@
           "name": "IBM"
         },
         "created": "2024-11-06T11:15:28.66041767-05:00",
-        "updated": "2026-03-31T15:16:16.403018247-04:00",
+        "updated": "2026-12-02T16:34:02.243687734-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/ded23616-e993-40e3-9935-68cfe3ad85ee?complete=true",
         "images": {
@@ -19160,7 +19160,7 @@
       {
         "id": "97f33c28-245a-49c6-b861-41b9dabdd242",
         "_id": "97f33c28-245a-49c6-b861-41b9dabdd242",
-        "_rev": "9-95bd0e19d58a25b4e099b9025431a7b8",
+        "_rev": "10-e52d01ee153a4af76f81f97f46e00ea9",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:97f33c28-245a-49c6-b861-41b9dabdd242",
         "name": "mx3d-metal-48x512",
         "kind": "plan",
@@ -19204,7 +19204,7 @@
           "name": "IBM"
         },
         "created": "2024-06-10T15:56:03.762659544-04:00",
-        "updated": "2026-02-25T12:36:47.122814658-05:00",
+        "updated": "2026-12-02T16:34:02.244099035-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/97f33c28-245a-49c6-b861-41b9dabdd242?complete=true",
         "images": {
@@ -19288,7 +19288,7 @@
       {
         "id": "46fba1c7-621e-451e-9925-b5eb7218d42e",
         "_id": "46fba1c7-621e-451e-9925-b5eb7218d42e",
-        "_rev": "9-99f2a010f1c92aeacc1a62b4c21a17e9",
+        "_rev": "10-8ece8ca168dfbb76f2e696a84bf28bf9",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:46fba1c7-621e-451e-9925-b5eb7218d42e",
         "name": "mx3d-metal-64x512",
         "kind": "plan",
@@ -19332,7 +19332,7 @@
           "name": "IBM"
         },
         "created": "2024-06-10T15:55:54.105514053-04:00",
-        "updated": "2026-02-25T12:36:47.216800718-05:00",
+        "updated": "2026-12-02T16:34:02.244107218-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/46fba1c7-621e-451e-9925-b5eb7218d42e?complete=true",
         "images": {
@@ -19416,7 +19416,7 @@
       {
         "id": "35e9a620-c9fa-430c-a729-6153b54028d3",
         "_id": "35e9a620-c9fa-430c-a729-6153b54028d3",
-        "_rev": "7-488f2a951244fc9c645c8f299aba9fdb",
+        "_rev": "8-886ef4de40c999f5a8d3cb4be25d4d76",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:35e9a620-c9fa-430c-a729-6153b54028d3",
         "name": "mx3d-metal-96x1024",
         "kind": "plan",
@@ -19458,7 +19458,7 @@
           "name": "IBM"
         },
         "created": "2024-06-10T14:54:27.915885941-04:00",
-        "updated": "2025-09-30T19:29:37.473483361-04:00",
+        "updated": "2026-12-02T16:34:02.24652788-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/35e9a620-c9fa-430c-a729-6153b54028d3?complete=true",
         "images": {
@@ -19542,7 +19542,7 @@
       {
         "id": "32d1d3ca-beb3-4779-85b7-19fa2de70ef0",
         "_id": "32d1d3ca-beb3-4779-85b7-19fa2de70ef0",
-        "_rev": "5-2b326675aff722242e368a59f8ae435a",
+        "_rev": "6-fb662747236dbd6c77a17cfd37df8bea",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:32d1d3ca-beb3-4779-85b7-19fa2de70ef0",
         "name": "mx3de-metal-48x512",
         "kind": "plan",
@@ -19587,7 +19587,7 @@
           "name": "IBM"
         },
         "created": "2026-03-10T17:01:36.815450063-04:00",
-        "updated": "2026-04-07T18:15:17.093825639-04:00",
+        "updated": "2026-12-02T16:34:02.25317468-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/32d1d3ca-beb3-4779-85b7-19fa2de70ef0?complete=true",
         "images": {
@@ -19671,7 +19671,7 @@
       {
         "id": "613f08c2-20b8-486c-876d-07e352e1641a",
         "_id": "613f08c2-20b8-486c-876d-07e352e1641a",
-        "_rev": "5-68c0ebecc18e0cabfdcdf4a352d211b5",
+        "_rev": "6-b1e9c32201d9d9be3572b6eaef6b66ae",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:613f08c2-20b8-486c-876d-07e352e1641a",
         "name": "mx3de-metal-64x512",
         "kind": "plan",
@@ -19716,7 +19716,7 @@
           "name": "IBM"
         },
         "created": "2026-03-10T17:01:51.067477588-04:00",
-        "updated": "2026-04-07T18:15:17.093824117-04:00",
+        "updated": "2026-12-02T16:34:02.253280361-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/613f08c2-20b8-486c-876d-07e352e1641a?complete=true",
         "images": {
@@ -19800,7 +19800,7 @@
       {
         "id": "7c95530b-d168-4552-8da6-86523a1decb4",
         "_id": "7c95530b-d168-4552-8da6-86523a1decb4",
-        "_rev": "7-536a7387e536187290e2d608182d7740",
+        "_rev": "8-c82b8b1cab53de118855a45e9adf60ef",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:7c95530b-d168-4552-8da6-86523a1decb4",
         "name": "ux2d-metal-112x3072",
         "kind": "plan",
@@ -19910,7 +19910,7 @@
           "name": "IBM"
         },
         "created": "2023-04-07T17:22:48.885Z",
-        "updated": "2024-09-11T09:47:32.401020932-04:00",
+        "updated": "2026-12-02T16:34:02.253451815-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/7c95530b-d168-4552-8da6-86523a1decb4?complete=true",
         "images": {
@@ -20114,7 +20114,7 @@
       {
         "id": "f6e871ac-71b2-4d30-b0e9-cb071b743aad",
         "_id": "f6e871ac-71b2-4d30-b0e9-cb071b743aad",
-        "_rev": "6-2681b25038fba31152a27b787d04b034",
+        "_rev": "7-e41f7d6599201c8805d0b0ca12bdf7bb",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:f6e871ac-71b2-4d30-b0e9-cb071b743aad",
         "name": "ux2d-metal-224x6144",
         "kind": "plan",
@@ -20224,7 +20224,7 @@
           "name": "IBM"
         },
         "created": "2023-04-07T17:22:53.77Z",
-        "updated": "2024-09-11T09:47:51.102860972-04:00",
+        "updated": "2026-12-02T16:34:02.260175632-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/f6e871ac-71b2-4d30-b0e9-cb071b743aad?complete=true",
         "images": {
@@ -20398,7 +20398,7 @@
       {
         "id": "a23fbb93-1a09-44ee-98c2-aafc42d285ff",
         "_id": "a23fbb93-1a09-44ee-98c2-aafc42d285ff",
-        "_rev": "7-7fd29928405acc5cd152f02d2554abff",
+        "_rev": "8-3570f7f097cc14d90accd8399f50c9fb",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:a23fbb93-1a09-44ee-98c2-aafc42d285ff",
         "name": "ux3-metal-16x512",
         "kind": "plan",
@@ -20441,7 +20441,7 @@
           "name": "IBM"
         },
         "created": "2024-06-10T15:57:02.471387796-04:00",
-        "updated": "2026-08-27T17:44:04.84426742-04:00",
+        "updated": "2026-12-02T16:34:02.26205754-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/a23fbb93-1a09-44ee-98c2-aafc42d285ff?complete=true",
         "images": {
@@ -20525,7 +20525,7 @@
       {
         "id": "043c2c06-b7df-4b04-9030-dc1026347361",
         "_id": "043c2c06-b7df-4b04-9030-dc1026347361",
-        "_rev": "9-325ee5da2dac21e34db9e3ae43e7d36f",
+        "_rev": "10-51e5658ef34af56ba4aceafd4e18eed3",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:043c2c06-b7df-4b04-9030-dc1026347361",
         "name": "ux3d-metal-16x512",
         "kind": "plan",
@@ -20569,7 +20569,7 @@
           "name": "IBM"
         },
         "created": "2024-06-10T14:54:29.543901157-04:00",
-        "updated": "2026-02-25T12:36:47.217564429-05:00",
+        "updated": "2026-12-02T16:34:02.264024263-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/043c2c06-b7df-4b04-9030-dc1026347361?complete=true",
         "images": {
@@ -20653,7 +20653,7 @@
       {
         "id": "3fd7f0d8-074d-4bba-a3aa-d2c21951f7c9",
         "_id": "3fd7f0d8-074d-4bba-a3aa-d2c21951f7c9",
-        "_rev": "5-9ced66386d13caa3f5865251840704bb",
+        "_rev": "6-08e64eaff7415ef701b0d969b4cf5454",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:3fd7f0d8-074d-4bba-a3aa-d2c21951f7c9",
         "name": "ux3de-metal-16x512",
         "kind": "plan",
@@ -20698,7 +20698,7 @@
           "name": "IBM"
         },
         "created": "2026-03-10T17:02:04.626983527-04:00",
-        "updated": "2026-04-07T18:15:17.095067785-04:00",
+        "updated": "2026-12-02T16:34:02.270228887-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/3fd7f0d8-074d-4bba-a3aa-d2c21951f7c9?complete=true",
         "images": {
@@ -20782,7 +20782,7 @@
       {
         "id": "139387fe-dc48-4d7d-a6b2-a2a2dcd709f2",
         "_id": "139387fe-dc48-4d7d-a6b2-a2a2dcd709f2",
-        "_rev": "6-4e0d8e2cedece60a62dfcbbabb7de4e9",
+        "_rev": "7-b55cddb5b95ee0ef24e61d001d36bb8b",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:139387fe-dc48-4d7d-a6b2-a2a2dcd709f2",
         "name": "vx2d-metal-96x1536",
         "kind": "plan",
@@ -20887,7 +20887,7 @@
           "name": "IBM"
         },
         "created": "2022-10-21T14:14:00.066Z",
-        "updated": "2024-11-21T21:07:08.370371255-05:00",
+        "updated": "2026-12-02T16:34:02.270261686-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/139387fe-dc48-4d7d-a6b2-a2a2dcd709f2?complete=true",
         "images": {
@@ -21091,7 +21091,7 @@
       {
         "id": "e1446b30-e026-4324-867b-c3f3ccd8ae25",
         "_id": "e1446b30-e026-4324-867b-c3f3ccd8ae25",
-        "_rev": "11-2205e6e85f22867db99b9fd73a8ceea1",
+        "_rev": "12-27c91b8052acdbb4ef8fe5e8d74ff986",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:e1446b30-e026-4324-867b-c3f3ccd8ae25",
         "name": "vx3-metal-16x256",
         "kind": "plan",
@@ -21181,7 +21181,7 @@
           "name": "IBM"
         },
         "created": "2023-12-18T10:34:41.240150118-05:00",
-        "updated": "2026-11-20T12:21:47.553906124-05:00",
+        "updated": "2026-12-02T16:34:02.270711129-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/e1446b30-e026-4324-867b-c3f3ccd8ae25?complete=true",
         "images": {
@@ -21385,7 +21385,7 @@
       {
         "id": "63a3624a-2a7a-46b1-b550-6906e21e4db2",
         "_id": "63a3624a-2a7a-46b1-b550-6906e21e4db2",
-        "_rev": "14-f40c351ca7b277b216356d76e1f08d8d",
+        "_rev": "15-8171addf309c4448504d7f893b48cdad",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:63a3624a-2a7a-46b1-b550-6906e21e4db2",
         "name": "vx3d-metal-16x256",
         "kind": "plan",
@@ -21477,7 +21477,7 @@
           "name": "IBM"
         },
         "created": "2023-12-18T10:35:04.633184543-05:00",
-        "updated": "2026-11-20T12:19:59.785074129-05:00",
+        "updated": "2026-12-02T16:34:02.275417112-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/63a3624a-2a7a-46b1-b550-6906e21e4db2?complete=true",
         "images": {
@@ -30595,7 +30595,7 @@
   {
     "id": "is.vpn-server",
     "_id": "is.vpn-server",
-    "_rev": "14-c907e1e91edeaa7ccdc31d02a03aba1a",
+    "_rev": "15-e342e1c66418309ae7ab7ebf776da7b0",
     "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::service:is.vpn-server",
     "name": "is.vpn-server",
     "kind": "service",
@@ -30666,7 +30666,6 @@
       "eu-de",
       "eu-es",
       "eu-gb",
-      "free",
       "fs cloud",
       "fs_ready",
       "fss",
@@ -30704,14 +30703,13 @@
     "pricing_tags": [
       "allow_internal_users",
       "paid",
-      "paid_only",
-      "free"
+      "paid_only"
     ],
     "provider": {
       "name": "IBM"
     },
     "created": "2021-07-22T00:56:31.884Z",
-    "updated": "2026-02-25T09:25:26.73663438-05:00",
+    "updated": "2026-12-02T15:40:49.177212676-05:00",
     "complete": true,
     "url": "https://globalcatalog.cloud.ibm.com/api/v1/is.vpn-server?complete=true",
     "images": {
@@ -31413,7 +31411,7 @@
       {
         "id": "f9050828-5afc-48f2-81a9-7425e0d15e35",
         "_id": "f9050828-5afc-48f2-81a9-7425e0d15e35",
-        "_rev": "3-dc4899b8a8711de915fc167bcf1a886a",
+        "_rev": "4-5aee37a9a68b417c87fc51b296213c97",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:f9050828-5afc-48f2-81a9-7425e0d15e35",
         "name": "gen2-vpn-server-beta",
         "kind": "plan",
@@ -31491,14 +31489,13 @@
           "us-south"
         ],
         "pricing_tags": [
-          "allow_internal_users",
-          "free"
+          "allow_internal_users"
         ],
         "provider": {
           "name": "IBM"
         },
         "created": "2021-07-22T19:55:46.351Z",
-        "updated": "2025-10-13T13:11:57.618368656-04:00",
+        "updated": "2026-12-02T15:40:18.963699724-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/f9050828-5afc-48f2-81a9-7425e0d15e35?complete=true",
         "images": {
@@ -98728,6 +98725,10 @@
           "service_endpoint_supported"
         ],
         "geo_tags": [
+          "au-syd",
+          "eu-de",
+          "eu-gb",
+          "jp-tok",
           "br-sao",
           "ca-tor",
           "che01",
@@ -98735,11 +98736,7 @@
           "jp-osa",
           "par01",
           "us-east",
-          "us-south",
-          "au-syd",
-          "eu-de",
-          "eu-gb",
-          "jp-tok"
+          "us-south"
         ],
         "pricing_tags": [
           "paygo"
@@ -134334,15 +134331,15 @@
       "us-south"
     ],
     "geo_tags": [
+      "br-sao",
+      "ca-tor",
+      "jp-tok",
       "eu-de",
       "au-syd",
       "us-east",
       "eu-es",
       "us-south",
-      "eu-gb",
-      "br-sao",
-      "ca-tor",
-      "jp-tok"
+      "eu-gb"
     ],
     "pricing_tags": [
       "paid",
@@ -145320,7 +145317,7 @@
   {
     "id": "86fb7610-0f92-11ea-a6a3-8b96ed1570d8",
     "_id": "86fb7610-0f92-11ea-a6a3-8b96ed1570d8",
-    "_rev": "5-aa5c301002b66670301b2bd720f70b11",
+    "_rev": "6-32e319d3dc1156507fbc09e00ec87280",
     "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::service:86fb7610-0f92-11ea-a6a3-8b96ed1570d8",
     "name": "directlink.connect",
     "kind": "service",
@@ -145388,7 +145385,6 @@
       "directlink",
       "financial services",
       "financial services validated",
-      "free",
       "fs cloud",
       "fs_ready",
       "fss",
@@ -145404,14 +145400,13 @@
     ],
     "pricing_tags": [
       "allow_internal_users",
-      "free",
       "paid"
     ],
     "provider": {
       "name": "IBM"
     },
     "created": "2020-05-14T21:42:23.329Z",
-    "updated": "2024-07-25T12:18:29.238254823-04:00",
+    "updated": "2026-12-02T15:42:49.935328109-05:00",
     "complete": true,
     "url": "https://globalcatalog.cloud.ibm.com/api/v1/86fb7610-0f92-11ea-a6a3-8b96ed1570d8?complete=true",
     "images": {
@@ -145674,7 +145669,7 @@
       {
         "id": "b5672de6-0256-468f-a596-78e927ba7523",
         "_id": "b5672de6-0256-468f-a596-78e927ba7523",
-        "_rev": "3-ac3cbebdca2817b37e54b908136ee1da",
+        "_rev": "4-fb6507e07be720540a501e52989f4be2",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:b5672de6-0256-468f-a596-78e927ba7523",
         "name": "connect-free-plan-for-beta",
         "kind": "plan",
@@ -145746,14 +145741,13 @@
           "global"
         ],
         "pricing_tags": [
-          "allow_internal_users",
-          "free"
+          "allow_internal_users"
         ],
         "provider": {
           "name": "IBM"
         },
         "created": "2020-05-15T15:09:37.892Z",
-        "updated": "2024-07-25T12:19:12.692187499-04:00",
+        "updated": "2026-12-02T15:42:21.582130322-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/b5672de6-0256-468f-a596-78e927ba7523?complete=true",
         "images": {
@@ -180044,19 +180038,19 @@
       "us-south"
     ],
     "geo_tags": [
-      "in-che",
-      "jp-osa",
       "eu-es",
       "jp-tok",
       "us-east",
       "eu-de",
       "eu-gb",
       "us-south",
-      "au-syd",
-      "in-mum",
+      "in-che",
       "ca-tor",
       "ca-mon",
-      "br-sao"
+      "au-syd",
+      "br-sao",
+      "jp-osa",
+      "in-mum"
     ],
     "pricing_tags": [
       "paid",
@@ -182607,7 +182601,7 @@
   {
     "id": "containers-kubernetes",
     "_id": "containers-kubernetes",
-    "_rev": "229-8076244485f0717dcf41a72ca627f8c8",
+    "_rev": "230-35b812b205f8e5f0d9d7db0df1e00c40",
     "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::service:containers-kubernetes",
     "name": "containers-kubernetes",
     "kind": "service",
@@ -182689,7 +182683,6 @@
       "fra02",
       "fra04",
       "fra05",
-      "free",
       "hipaa",
       "iam_compatible",
       "ibm_created",
@@ -182781,14 +182774,13 @@
     "pricing_tags": [
       "paid",
       "paid_only",
-      "allow_internal_users",
-      "free"
+      "allow_internal_users"
     ],
     "provider": {
       "name": "IBM"
     },
     "created": "2017-09-19T15:07:21.712Z",
-    "updated": "2026-07-28T10:23:05.026549979-04:00",
+    "updated": "2026-12-02T17:19:21.171155573-05:00",
     "complete": true,
     "url": "https://globalcatalog.cloud.ibm.com/api/v1/containers-kubernetes?complete=true",
     "images": {
@@ -218008,6 +218000,7 @@
     "longDescription": "The world's best no-code Agentic platform. From RAG to multi-agent generative AI systems with native Governance.\n\nNeuralSeek completely automates Retrieval Augmented Generation (RAG) usecases, backed by business-friendly no-code agents.\n\nNeuralSeek's mAIstro platform lets business users quickly build complex LLM-backed processes with greater scalability than hardcoding in python, and without knowing any code.\n\nIndustry Leading Retrieval Augmented Generation\n\nStrong Corporate Controls, human in the loop.\n\nAutomatic Virtual Agent Builder\n\nAutomatically create & monitor conversations into leading Virtual Agent platforms.\n\nProtection from Prompt Injection and harmful content\n\nAutomatically cleanse and protect against malicious user input\n\nFull RAG Governance - Executive-level and SME dashboards to monitor answer generation, system performance, content insights and configuration churn\n\nIntegrated versioning controls\n\nCategory and Intent-level control \n\nSet confidence thresholds, custom responses and fallbacks per category.\n\nAutomatically prompt-tune LLM’s at the intent level\n\nAutomatic Content Cleansing\n\nPreprocess complex embedded tables\n\nCross-language / automatic Translation\n\nAnswer questions in languages other than the documentation\n\nCorporate Logging - Log all actions for corporate audit & compliance.\n\nAnswer Provenance & Hallucination detection / removal\n\nTrace answers directly to source documents\n\nSemantic Analysis helps users understand the confidence of answers \nand eliminate hallucination\n\nPII Detection / Removal\n\nFlag, Mask, Hide, or Delete PII on user input.\n\nDynamic Personalization\n\nLeverage SSO or user data to tailor responses specifically to users.\n\nIntegrate structured & unstructured data across endless sources. \n\nCreate scalable LLM-backed processes in seconds.\n\nGenerate files and documents, create synthetic data\n\nConnect to REST endpoints,  automatically send Email\n\n60+ prebuilt functions to snap together in limitless ways\n",
     "displayName": "NeuralSeek",
     "imageUrl": "https://console.neuralseek.com/images/ns-white.svg",
+    "localSvgIcon": "/generated/icons/d97bd0c3-a8e5-4f3d-b925-16380e039a9a.svg",
     "localPngIcon": "/generated/icons/d97bd0c3-a8e5-4f3d-b925-16380e039a9a.png"
   },
   {
@@ -218363,6 +218356,7 @@
     "longDescription": "At NeuralSeek, we understand that implementing AI-powered solutions requires expert guidance and support to achieve optimal results. Our comprehensive professional services team partners with you throughout your journey, providing end-to-end support for implementation, seamless integration with your existing systems, thorough team training, and ongoing technical assistance. Whether you're just getting started with NeuralSeek or looking to optimize your current deployment, our experienced consultants ensure you maximize the value of your investment while maintaining the highest standards of accuracy and performance. We're committed to helping your organization harness the full potential of AI-driven customer support solutions.\n\n\nOnce you provision an instance of our professional services, you will then be able to pre-purchase blocks of hours which are valid to be consumed for 1 year after purchase.",
     "displayName": "NeuralSeek Professional Services",
     "imageUrl": "https://console.neuralseek.com/images/ns-white.svg",
+    "localSvgIcon": "/generated/icons/266c5178-8d88-40a9-966f-ea9f775bab05.svg",
     "localPngIcon": "/generated/icons/266c5178-8d88-40a9-966f-ea9f775bab05.png"
   },
   {
@@ -248323,7 +248317,7 @@
   {
     "id": "b95f7546-4719-464a-b5a1-c772c884ad8f",
     "_id": "b95f7546-4719-464a-b5a1-c772c884ad8f",
-    "_rev": "8-9016ef7136da7a3a51852ab0a18f1ca0",
+    "_rev": "9-8031b6a2f672fc55a10629d6c6ee8432",
     "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::service:b95f7546-4719-464a-b5a1-c772c884ad8f",
     "name": "openshift-vs",
     "kind": "service",
@@ -248339,39 +248333,30 @@
     "active": true,
     "tags": [
       "compute",
-      "allow_internal_users",
       "apidocs_enabled",
       "cbr_enabled",
       "custom_kind_service",
       "eu access support",
-      "free",
       "fs_ready",
       "ibm_created",
       "ibm-release",
       "odf",
       "pci",
-      "rc_compatible",
-      "service_endpoint_supported",
       "support_ibm",
-      "virtualservers",
-      "vpc_private_endpoint"
-    ],
-    "pricing_tags": [
-      "free",
-      "allow_internal_users"
+      "virtualservers"
     ],
     "provider": {
       "name": "IBM"
     },
     "created": "2026-06-18T06:24:42.33646015-04:00",
-    "updated": "2026-11-12T06:20:09.901812942-05:00",
+    "updated": "2026-12-02T15:32:46.874852841-05:00",
     "complete": true,
     "url": "https://globalcatalog.cloud.ibm.com/api/v1/b95f7546-4719-464a-b5a1-c772c884ad8f?complete=true",
     "images": {
       "image": "https://cache.globalcatalog.cloud.ibm.com/api/v1/openshift/artifacts/cache/bf27a361e68466aaada29974521faee1-public/openshift_icon_32_2.svg"
     },
     "metadata": {
-      "rc_compatible": true,
+      "rc_compatible": false,
       "other": {
         "PC": {
           "support": {
@@ -248379,24 +248364,6 @@
             "url": "https://cloud.ibm.com/unifiedsupport/supportcenter"
           }
         }
-      },
-      "service": {
-        "type": "",
-        "iam_compatible": false,
-        "unique_api_key": false,
-        "rc_provisionable": false,
-        "bindable": true,
-        "async_provisioning_supported": false,
-        "async_unprovisioning_supported": false,
-        "user_defined_service": null,
-        "extension": null,
-        "plan_updateable": false,
-        "state": "",
-        "service_check_enabled": false,
-        "test_check_interval": 0,
-        "service_key_supported": false,
-        "custom_create_page_hybrid_enabled": false,
-        "parameters": null
       },
       "ui": {
         "strings": {
@@ -267816,12 +267783,12 @@
       "watson"
     ],
     "geo_tags": [
-      "us-east",
       "au-syd",
       "eu-de",
       "eu-gb",
       "jp-tok",
-      "us-south"
+      "us-south",
+      "us-east"
     ],
     "pricing_tags": [
       "free",
@@ -297624,12 +297591,12 @@
       "watson"
     ],
     "geo_tags": [
+      "jp-tok",
+      "eu-de",
       "eu-gb",
       "us-south",
       "au-syd",
-      "ca-tor",
-      "jp-tok",
-      "eu-de"
+      "ca-tor"
     ],
     "pricing_tags": [
       "free",
@@ -298555,12 +298522,12 @@
           "gc_migrate"
         ],
         "geo_tags": [
-          "au-syd",
-          "ca-tor",
-          "jp-tok",
           "eu-de",
           "eu-gb",
-          "us-south"
+          "us-south",
+          "au-syd",
+          "ca-tor",
+          "jp-tok"
         ],
         "pricing_tags": [
           "free",
@@ -306552,12 +306519,12 @@
       "watsonx"
     ],
     "geo_tags": [
-      "eu-gb",
       "au-syd",
       "ca-tor",
       "eu-de",
       "jp-tok",
-      "us-south"
+      "us-south",
+      "eu-gb"
     ],
     "pricing_tags": [
       "paid_only",
@@ -310190,10 +310157,10 @@
           "iodine"
         ],
         "geo_tags": [
-          "eu-gb",
           "eu-de",
           "jp-tok",
-          "us-south"
+          "us-south",
+          "eu-gb"
         ],
         "pricing_tags": [
           "paid_only",
