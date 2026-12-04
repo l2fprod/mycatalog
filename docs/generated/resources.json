@@ -571,14 +571,14 @@
       "us-south"
     ],
     "geo_tags": [
-      "eu-gb",
-      "us-south",
-      "au-syd",
       "br-sao",
       "ca-tor",
       "jp-tok",
       "eu-de",
-      "us-east"
+      "us-east",
+      "eu-gb",
+      "us-south",
+      "au-syd"
     ],
     "pricing_tags": [
       "allow_internal_users",
@@ -5949,7 +5949,6 @@
       "us-south"
     ],
     "geo_tags": [
-      "che01",
       "br-sao",
       "ca-mon",
       "ca-tor",
@@ -5964,7 +5963,8 @@
       "satcon_wdc",
       "us-east",
       "us-south",
-      "au-syd"
+      "au-syd",
+      "che01"
     ],
     "pricing_tags": [
       "paygo",
@@ -6530,13 +6530,13 @@
       "us-south"
     ],
     "geo_tags": [
-      "br-sao",
-      "jp-tok",
-      "us-east",
       "au-syd",
       "eu-gb",
       "eu-de",
-      "us-south"
+      "us-south",
+      "br-sao",
+      "jp-tok",
+      "us-east"
     ],
     "pricing_tags": [
       "allow_internal_users",
@@ -10417,18 +10417,18 @@
     ],
     "geo_tags": [
       "br-sao",
-      "in-mum",
-      "ca-mon",
+      "jp-osa",
+      "eu-es",
+      "jp-tok",
+      "us-east",
+      "ca-tor",
       "eu-de",
       "eu-gb",
       "us-south",
       "au-syd",
       "in-che",
-      "jp-osa",
-      "eu-es",
-      "jp-tok",
-      "us-east",
-      "ca-tor"
+      "in-mum",
+      "ca-mon"
     ],
     "pricing_tags": [
       "paid",
@@ -15584,8 +15584,8 @@
       "us-east"
     ],
     "geo_tags": [
-      "eu-de",
-      "us-east"
+      "us-east",
+      "eu-de"
     ],
     "pricing_tags": [
       "allow_internal_users",
@@ -21376,9 +21376,9 @@
         "displayName": "Starter"
       }
     ],
-    "description": "Chat with Your Infrastructure!\nMeet WANDA(Wanclouds Digital Assistant) : Your 24/7 AIOps solution for Hybrid Cloud Operations",
-    "longDescription": "Wanclouds AI (WANDA) allows you to create one or multiple AI Assistants for Cloud and IT Infrastructure management. It covers multi-vendor infrastructure resources and workloads including servers (Linux, Windows),firewalls, network routers, switches, VMware, Kubernetes and more. The Solution covers devices deployed in the cloud (IBM Cloud, other cloud) as well as On-Premise and Edge or Remote Sites.You can add your cloud, on-premises, and edge devices into a single platform, creating a unified interface for your entire infrastructure.\n\n\n\n\n\n\n\nThink of it as your AI Expert Assistant(s) to help you watch your infrastructure 24x7, integrated with your existing monitoring, logging tools, devices, and fully aware of your policies and guidelines. It continuously monitors the health, logs, and metrics of your cloud and IT infrastructure. Proactively track configuration changes, software updates, and system behavior to ensure your environments run smoothly and cost-effectively.\n\n\n\n\n\n\n\nBy combining monitoring, logs, troubleshooting, and intelligent querying, it helps IT teams dramatically reduce the time to diagnose and resolve issues, all while learning and adapting to your unique environment through its contextual memory capabilities. Moreover, you can run security and optimization assessments on-demand as well as query any aspect of your infrastructure.\n\n\n\n\n\n\n\nKey Features\n\n\n\n\n-  Add cloud Environments (such as IBM Cloud VPC, Classic), On-Premise resources, as well as other cloud workloads.\n\n- Add VMware resources or individual servers, routers, firewalls, and switches.\n\n-  Configuration & Change Tracking – Watches for configuration drifts, software updates, and system changes that may impact stability.\n\n\n-  Troubleshooting & Root-Cause Analysis – Performs root-cause analysis and provides guided remediation steps to resolve issues faster.\n\n\n\n\n\n- Proactive Monitoring – Continuously collects health, logs, and performance data from servers, GPUs, network devices, and applications.\n\n- Perform Security risk assessments and compliance audits against known industry and government standards such as PCI, HIPAA, SOC2, NIST etc\n\n\n\n\n-  Intelligent Querying – Answer natural language queries such as “What caused the last outage?” or “How is my cluster performing today?”.\n\n\n\n\n -  Adaptive Learning – Learns your infrastructure over time with a memory component, improving accuracy and insights.\n\n\n\n\n -  24x7 Availability – Acts as a round-the-clock virtual engineer without the overhead of traditional staffing.\n\n\n\n\n\n- Review existing policy and compliance documents and create what’s missing or required\n\n\n\n\n- Identify optimization opportunities to reduce costs and eliminate wastage\n\n\n\n\n- Create Executive summaries against your infrastructure state as required\n\n\n\n\n- Track software deployed in your infrastructure and discover EOL and assess risk levels \n\n\n\n\n- Backup and Migrate your VSIs and data volumes to IBM COS, making them ready for restoration in IBM Cloud VPC.\n\n\n\n\n- Backup and Migrate your VMware / VCF VMs and Data to IBM COS and ready to restore as VPC native VSIs and volumes.\n\n\n\n\n\n\n\nBenefits\n\n\n\n\n  -  Faster Root-Cause Analysis – Reduce troubleshooting times from hours to minutes.\n\n\n\n\nIncrease uptime and reliability by tracking security compliance gaps and risks across your IT and cloud infrastructure. \n\nKeep costs in control by assessing wastage and oversized infrastructure resources\n\n\n\n\n -  Increased Reliability – Identify and resolve issues before they escalate.\n\n\n\n\n -  Cost-Effective Operations – Reduce operational costs by up to 50%. A fraction of the cost of adding human NOC/SRE staff.\n\n\n\n\n -  Improved IT Productivity – 3X and more productivity gains. Free up engineering teams to focus on innovation, not firefighting.\n\n\n\n\n -  Scalable & Adaptable – Grows with your environment and continuously learns from it.\n\n\n\n\n- Addresses skill gaps with its expert troubleshooting, management, and assessments ranging from Windows, Linux to Nvidia GPUs as well as Firewalls and multi-vendor network devices.\n\n\n\n\n\n\n\n   \n\n\n\n\nWanclouds AI (WANDA) is your always-on AI engineer from Wanclouds, helping you stay ahead of outages, errors, security risks, and costly downtime..\n\n\n\n\n\n\n\nIf you need a private instance of Wanclouds AI dedicated to your cloud and IT infrastructure resources, please contact Wanclouds at www.wanclouds.net or sales@wanclouds.net\n\n\n\n\n\n\n",
-    "displayName": "WANDA Agentic AI  - AIOps as a Service - for Hybrid Infrastructure Management",
+    "description": "Meet WANDA Agentic AI : Your 24/7 AIOps, AISecOps, Migrations, and Backup Assistant for Hybrid Cloud",
+    "longDescription": "\n\nWanclouds AI (WANDA) – Agentic AI for Cloud & IT Operations, Migration and Data Protection\n\n\n\n\nChat with Your Infrastructure. Understand Everything. Automate What Matters.\n\n=============================================\n\n\nWanclouds AI (WANDA) is a unified Agentic AI platform for Cloud and IT Operations, Infrastructure Modernization, Migration, and Data Protection. WANDA brings together infrastructure intelligence, continuous root-cause analysis, predictive operations, and intelligent automation to help enterprises manage, modernize, and protect their infrastructure from a single platform.\n\nWANDA supports heterogeneous, multi-vendor infrastructure and workloads across IBM Cloud VPC, IBM Cloud Classic, other public clouds, on-premises data centers, and edge or remote sites. It covers virtual and physical servers, Linux and Windows workloads, VMware/VCF, Microsoft Hyper-V, Kubernetes, GPUs, firewalls, routers, switches, and other workloads and apps.\n\nWANDA integrates with your existing observability, monitoring, logging, SIEM, network management, and IT Service Management (ITSM) solutions, bringing together otherwise siloed infrastructure data into a unified, contextual intelligence layer. It correlates infrastructure topology, dependencies, metrics, logs, alerts, events, and configuration changes to deliver actionable insights and automate complex operational workflows.\n\nThink of WANDA as your always-on AI Cloud and IT Operations Engineer — continuously watching your infrastructure, investigating issues, predicting potential problems, identifying security and optimization opportunities, and executing infrastructure operations in accordance with your policies and authorized permissions.\n\nBeyond infrastructure monitoring and troubleshooting, WANDA enables enterprises to execute the complete cloud migration lifecycle — from discovery, assessment, and target VPC architecture design to infrastructure provisioning, workload backup, and migration of virtual machines and attached data volumes to IBM Cloud VPC.\n\nWANDA also provides integrated backup and recovery capabilities to help enterprises protect their workloads and data across IBM Cloud and supported VMware and Hyper-V environments.\n\n\n=============================================\n\n\nKey Features\n1. Unified Infrastructure Intelligence\n\nDiscover and manage infrastructure across IBM Cloud VPC, IBM Cloud Classic, other public clouds, on-premises data centers, and edge environments.\n\nDiscover virtual machines, physical servers, storage, Kubernetes clusters, GPUs, firewalls, routers, switches, and other infrastructure resources.\n\nBuild a contextual understanding of infrastructure topology, resource relationships, application dependencies, and operational history.\n\nCreate one or multiple specialized AI assistants tailored to your infrastructure, operational teams, and business requirements.\n\nInteract with your entire infrastructure using natural language through a unified conversational interface.\n\n2. Continuous Root-Cause Analysis and Intelligent Troubleshooting\n\nSubscribe to alerts and events from existing monitoring, observability, and infrastructure management solutions.\n\nAutomatically initiate root-cause analysis when infrastructure incidents or alerts are detected.\n\nCorrelate metrics, logs, events, configuration changes, and infrastructure dependencies across multiple systems and tools.\n\nIdentify probable root causes, affected resources, and potential downstream impact.\n\nProvide actionable remediation recommendations and support authorized operational workflows.\n\nGenerate incident summaries and technical reports for engineering, operations, and management teams.\n\n3. Predictive Infrastructure Operations\n\nContinuously analyze infrastructure health, availability, utilization, and performance.\n\nIdentify emerging performance bottlenecks, resource constraints, and potential infrastructure failures.\n\nPredict potential capacity, health, and performance issues using historical and current infrastructure data.\n\nTrack configuration drift, software changes, and infrastructure behavior.\n\nSchedule recurring health checks, assessments, reports, and operational tasks.\n\nProactively identify opportunities to improve infrastructure reliability, availability, and efficiency.\n\n4. End-to-End Cloud Migration and Modernization\n\nAccelerate your journey to IBM Cloud VPC with WANDA's integrated, AI-driven migration capabilities.\n\nSupported migration sources include:\n\nIBM Cloud Classic Infrastructure.\n\nVMware vSphere and VMware Cloud Foundation (VCF), deployed on-premises or in the cloud.\n\nMicrosoft Hyper-V environments, deployed on-premises or in the cloud.\n\nWANDA supports the complete migration lifecycle, including:\n\nDiscovery and Assessment: Discover source infrastructure, virtual machines, attached data volumes, configurations, and resource utilization.\n\nMigration Planning: Assess migration readiness, identify potential risks, and develop workload migration plans.\n\nVPC Architecture Design: Design target IBM Cloud VPC environments, including virtual server profiles, storage, networking, subnets, and security configurations.\n\nResource Mapping and Optimization: Map source workloads to appropriate IBM Cloud VPC resources and identify rightsizing and cost optimization opportunities.\n\nInfrastructure Provisioning: Provision the required target IBM Cloud VPC infrastructure based on the approved architecture.\n\nWorkload and Data Backup: Back up supported virtual machines, servers, and attached data volumes to IBM Cloud Object Storage (COS).\n\nMigration and Restoration: Migrate supported workloads and data into IBM Cloud VPC as native virtual server instances and storage volumes.\n\nWANDA simplifies infrastructure modernization by bringing assessment, architecture design, provisioning, backup, and migration together within a single Agentic AI platform.\n\n5. Backup, Restore and Data Protection\n\nBack up and restore supported virtual servers, virtual machines, and attached data volumes across IBM Cloud VPC, IBM Cloud Classic, VMware/VCF, and Microsoft Hyper-V environments.\n\nLeverage IBM Cloud Object Storage (COS) for supported workload and data backups.\n\nSchedule recurring backup operations and monitor backup execution status.\n\nRestore supported workloads and data volumes to compatible target environments.\n\nLeverage backup and recovery capabilities for infrastructure modernization, migration, and business continuity initiatives.\n\nManage supported backup and restoration workflows through a unified conversational and automation interface.\n\n6. Integration with Existing IT Operations Ecosystems\n\nWANDA complements your existing infrastructure management and security investments by integrating with a broad range of enterprise solutions across cloud and on-premises environments.\n\nSupported integrations include:\n\nObservability and Application Performance Management: IBM Cloud Logging and Monitoring, AppDynamics, New Relic, Datadog, Prometheus, Grafana, and OpenTelemetry and more.\n\nInfrastructure and Network Monitoring: SolarWinds, Zabbix, Prometheus, ELK, and AWS CloudWatch and more.\n\nLogging and Analytics: Splunk, IBM Cloud Logs, Elasticsearch/ELK, and Loki.\n\nSecurity and SIEM: FortiSIEM, Splunk, Fortinet FortiGate, and Palo Alto Networks Panorama.\n\nNetwork and Infrastructure Intelligence: F5, ExtraHop, Infoblox, Elastic Search, and multi-vendor network devices.\n\nIT Service Management: ServiceNow and BMC Helix.\n\nCloud and Virtualization: IBM Cloud, AWS, VMware vCenter, Microsoft Hyper-V, Kubernetes, and Red Hat OpenShift.\n\nCode Repo: Github\n\nWANDA correlates information across these systems to provide a unified view of infrastructure health, incidents, risks, and operational opportunities without requiring enterprises to replace their existing tools.\n\n7. Security, Compliance and Infrastructure Governance\n\nPerform on-demand infrastructure security risk and compliance assessments.\n\nAssess infrastructure against applicable industry and government frameworks, including PCI DSS, HIPAA, SOC 2, and NIST.\n\nIdentify configuration risks, security gaps, outdated software, and end-of-life technologies.\n\nReview existing security policies, operational guidelines, and compliance documentation.\n\nIdentify documentation gaps and generate recommended policies and procedures.\n\nSupport policy-aware infrastructure operations based on configured access controls and permissions.\n\n8. Cost Optimization and Operational Efficiency\n\nIdentify underutilized, oversized, and idle infrastructure resources.\n\nRecommend infrastructure rightsizing and capacity optimization opportunities.\n\nAssess potential cost savings across cloud and on-premises environments.\n\nOptimize target infrastructure sizing as part of cloud migration and modernization initiatives.\n\nGenerate infrastructure health, cost, security, and executive-level reports.\n\nLeverage contextual memory to improve infrastructure-specific insights and recommendations over time.\n\n\n\n=============================================\n\n\nBenefits\n\nFaster Incident Resolution: Reduce the time required to investigate infrastructure incidents through automated root-cause analysis and cross-platform event correlation.\n\nImproved Availability and Reliability: Proactively identify potential infrastructure failures, performance degradation, and capacity constraints before they escalate.\n\nAccelerated IBM Cloud Adoption: Simplify and accelerate migrations from IBM Cloud Classic, VMware/VCF, and Hyper-V to IBM Cloud VPC.\n\nSimplified Infrastructure Modernization: Bring assessment, architecture design, provisioning, backup, and migration together within one platform.\n\nEnhanced Data Protection: Protect critical workloads and data through integrated backup and recovery capabilities.\n\nReduced Operational Costs: Identify infrastructure wastage, automate repetitive operational tasks, and reduce dependence on fragmented tools and manual processes.\n\nIncreased IT Productivity: Enable engineering, NOC, SRE, and infrastructure teams to focus on strategic initiatives rather than repetitive troubleshooting and operational tasks.\n\nImproved Security and Compliance Posture: Continuously identify infrastructure risks, configuration gaps, and optimization opportunities through integrated intelligence and assessments.\n\nMaximize Existing Technology Investments: Extend the value of existing monitoring, observability, SIEM, logging, and ITSM platforms without requiring a rip-and-replace approach.\n\nAddress Infrastructure Skills Gaps: Access always-on AI expertise across cloud, virtualization, operating systems, networking, storage, GPUs, and security infrastructure.\n\nOne Agentic AI Platform for Your Infrastructure Lifecycle\n\nFrom continuous monitoring, automated root-cause analysis, and predictive operations to infrastructure design, provisioning, cloud migration, and data protection, WANDA helps enterprises move from reactive IT operations to intelligent, proactive, and increasingly autonomous infrastructure management.\n\nWanclouds AI (WANDA) — Your always-on AI Cloud and IT Operations Engineer.\n\nPrivate and Dedicated Deployments\n\nWANDA is also available as a dedicated private instance for enterprises with specific security, data privacy, regulatory, and data sovereignty requirements, including deployment within customer-controlled environments.\n\nFor private deployments, enterprise licensing, migration services, or additional information, please contact Wanclouds.\n\nWebsite:https://www.wanclouds.net\n\nEmail: sales@wanclouds.net\n\n\n",
+    "displayName": "WANDA Agentic AI for Cloud IT Ops Migrations and Data Protection",
     "imageUrl": "https://wanclouds.ai/images/logoblue.svg",
     "localSvgIcon": "/generated/icons/52e7e0a3-820b-447a-ad01-af292665a20e.svg",
     "localPngIcon": "/generated/icons/52e7e0a3-820b-447a-ad01-af292665a20e.png"
@@ -21808,12 +21808,12 @@
       "us-south"
     ],
     "geo_tags": [
+      "jp-tok",
       "eu-de",
       "eu-gb",
       "us-south",
       "au-syd",
-      "ca-tor",
-      "jp-tok"
+      "ca-tor"
     ],
     "pricing_tags": [
       "free",
@@ -22152,12 +22152,12 @@
       "watsonx"
     ],
     "geo_tags": [
-      "au-syd",
-      "ca-tor",
       "eu-de",
       "jp-tok",
       "us-south",
-      "eu-gb"
+      "eu-gb",
+      "au-syd",
+      "ca-tor"
     ],
     "pricing_tags": [
       "paid_only",
