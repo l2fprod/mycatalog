@@ -571,14 +571,14 @@
       "us-south"
     ],
     "geo_tags": [
-      "au-syd",
       "br-sao",
       "ca-tor",
       "jp-tok",
       "eu-de",
       "us-east",
       "eu-gb",
-      "us-south"
+      "us-south",
+      "au-syd"
     ],
     "pricing_tags": [
       "allow_internal_users",
@@ -745,7 +745,6 @@
       "us-south"
     ],
     "geo_tags": [
-      "jp-osa",
       "au-syd",
       "br-sao",
       "ca-tor",
@@ -753,7 +752,8 @@
       "jp-tok",
       "us-east",
       "us-south",
-      "eu-de"
+      "eu-de",
+      "jp-osa"
     ],
     "pricing_tags": [
       "paygo",
@@ -3931,6 +3931,7 @@
       "vpc_private_endpoint"
     ],
     "geo_tags": [
+      "in-mum",
       "au-syd",
       "br-sao",
       "ca-tor",
@@ -3941,8 +3942,7 @@
       "jp-osa",
       "jp-tok",
       "us-east",
-      "us-south",
-      "in-mum"
+      "us-south"
     ],
     "pricing_tags": [
       "paid_only",
@@ -5949,6 +5949,7 @@
       "us-south"
     ],
     "geo_tags": [
+      "au-syd",
       "che01",
       "br-sao",
       "ca-mon",
@@ -5963,8 +5964,7 @@
       "par01",
       "satcon_wdc",
       "us-east",
-      "us-south",
-      "au-syd"
+      "us-south"
     ],
     "pricing_tags": [
       "paygo",
@@ -6378,15 +6378,15 @@
       "us-south"
     ],
     "geo_tags": [
-      "eu-es",
-      "us-south",
       "eu-gb",
       "br-sao",
       "ca-tor",
       "jp-tok",
       "eu-de",
       "au-syd",
-      "us-east"
+      "us-east",
+      "eu-es",
+      "us-south"
     ],
     "pricing_tags": [
       "paid",
@@ -6530,13 +6530,13 @@
       "us-south"
     ],
     "geo_tags": [
-      "eu-gb",
-      "eu-de",
       "us-south",
       "br-sao",
       "jp-tok",
       "us-east",
-      "au-syd"
+      "au-syd",
+      "eu-gb",
+      "eu-de"
     ],
     "pricing_tags": [
       "allow_internal_users",
@@ -9554,30 +9554,6 @@
     "localPngIcon": "/generated/icons/cf329950-0a3e-11e8-922e-f1366c6e1c83-hcx.png"
   },
   {
-    "id": "e8294950-6243-4f19-ad52-537270c5ceb5",
-    "name": "heimr-cps01",
-    "kind": "service",
-    "tags": [
-      "compute",
-      "consulting_tab",
-      "custom_kind_service",
-      "ibm_third_party",
-      "professional services",
-      "support_third_party"
-    ],
-    "metadata": {
-      "service": {},
-      "ui": {}
-    },
-    "plans": [],
-    "description": "We can manage and migrate your IBM Cloud environment",
-    "longDescription": "Heimr can manage and support your IBM Cloud environment.\nOur team is ready to build with our partners taylor made solution.",
-    "displayName": "heimr.co - Cloud Professional Services",
-    "imageUrl": "https://heimr.co/wp-content/uploads/2025/01/heimr.logo_.white_.v2_square.png",
-    "geo_tags": [],
-    "localPngIcon": "/generated/icons/e8294950-6243-4f19-ad52-537270c5ceb5.png"
-  },
-  {
     "id": "cf329950-0a3e-11e8-922e-f1366c6e1c83-horizon",
     "name": "horizon",
     "kind": "service",
@@ -10416,16 +10392,16 @@
       "us-south"
     ],
     "geo_tags": [
-      "br-sao",
-      "in-che",
       "jp-osa",
-      "ca-tor",
-      "ca-mon",
-      "au-syd",
-      "in-mum",
       "eu-es",
       "jp-tok",
       "us-east",
+      "ca-tor",
+      "ca-mon",
+      "au-syd",
+      "br-sao",
+      "in-che",
+      "in-mum",
       "eu-de",
       "eu-gb",
       "us-south"
@@ -18727,12 +18703,12 @@
       "watson"
     ],
     "geo_tags": [
-      "us-south",
       "us-east",
       "au-syd",
       "eu-de",
       "eu-gb",
-      "jp-tok"
+      "jp-tok",
+      "us-south"
     ],
     "pricing_tags": [
       "free",
@@ -21366,14 +21342,14 @@
       {
         "id": "8a1b0b0b-ac85-4abd-aa4e-3d1b29939ddd",
         "name": "premium",
-        "description": "Up to 50 devices\n20M Credits\nData retention: 1 month",
-        "displayName": "Premium"
+        "description": "What's included:\nEverything in Free, plus:\nConnect cloud accounts, on-prem infrastructure and devices (servers, network, apps)\nMigrate Resources to Cloud (Covers IBM Cloud, VMware, HyperV, and AWS, with GCP and Azure coming soon)\nBackup and DR for VMs and Data (IBM Cloud and AWS)\nBackup and DR for On-Premise to Cloud (VMware, HyperV, KVM based VMs and Data)\nInfrastructure optimization recommendations\nMemory-driven intelligence & pattern learning\nLarge Infrastructure Assessment Report\nContinuous compliance & security (CIS, NIST, PCI, ISO, SOC2)\nSelf-Driven Cloud Migration - assess, design, provision, migrate, verify\nSelf-Managed Backup & Restore - Backup On-Premise VMs and Data to Cloud and Restore on-demand\nTeam Collaboration and member invitations\nEarlier access to new and advanced features",
+        "displayName": "Self Managed"
       },
       {
         "id": "f3e9f157-5e81-4419-a6e1-af294c06d3b6",
         "name": "wanclouds-minimal-test",
-        "description": "Up to 15 devices\n10M Credits\nData retention: 2 weeks",
-        "displayName": "Starter"
+        "description": "What's included:\nEverything in Self-Managed, plus:\nWanclouds will assign SREs, Ops Support staff to help manage the environment\nWanclouds will execute updates, optimizations, and fixes coordinated with the customer\nHelp setup and execute supported Migrations and DR expertises\nProvide 24x7 expert support\nMigrate Resources to Cloud (Covers IBM Cloud, VMware, HyperV, and AWS, with GCP and Azure coming soon) - covers VMs and attached data volumes\nBackup and DR for On-Premise to Cloud or within Clouds (VMware, HyperV, KVM based VMs and Data) - covers VMs and attached data volumes",
+        "displayName": "Manage with Wanclouds"
       }
     ],
     "description": "Meet WANDA Agentic AI : Your 24/7 AIOps, AISecOps, Migrations, and Backup Assistant for Hybrid Cloud",

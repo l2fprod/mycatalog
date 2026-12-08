@@ -7392,14 +7392,14 @@
       "us-south"
     ],
     "geo_tags": [
-      "au-syd",
       "br-sao",
       "ca-tor",
       "jp-tok",
       "eu-de",
       "us-east",
       "eu-gb",
-      "us-south"
+      "us-south",
+      "au-syd"
     ],
     "pricing_tags": [
       "allow_internal_users",
@@ -10605,7 +10605,6 @@
       "us-south"
     ],
     "geo_tags": [
-      "jp-osa",
       "au-syd",
       "br-sao",
       "ca-tor",
@@ -10613,7 +10612,8 @@
       "jp-tok",
       "us-east",
       "us-south",
-      "eu-de"
+      "eu-de",
+      "jp-osa"
     ],
     "pricing_tags": [
       "paygo",
@@ -46815,6 +46815,7 @@
       "vpc_private_endpoint"
     ],
     "geo_tags": [
+      "in-mum",
       "au-syd",
       "br-sao",
       "ca-tor",
@@ -46825,8 +46826,7 @@
       "jp-osa",
       "jp-tok",
       "us-east",
-      "us-south",
-      "in-mum"
+      "us-south"
     ],
     "pricing_tags": [
       "paid_only",
@@ -115068,6 +115068,7 @@
       "us-south"
     ],
     "geo_tags": [
+      "au-syd",
       "che01",
       "br-sao",
       "ca-mon",
@@ -115082,8 +115083,7 @@
       "par01",
       "satcon_wdc",
       "us-east",
-      "us-south",
-      "au-syd"
+      "us-south"
     ],
     "pricing_tags": [
       "paygo",
@@ -134331,15 +134331,15 @@
       "us-south"
     ],
     "geo_tags": [
-      "eu-es",
-      "us-south",
       "eu-gb",
       "br-sao",
       "ca-tor",
       "jp-tok",
       "eu-de",
       "au-syd",
-      "us-east"
+      "us-east",
+      "eu-es",
+      "us-south"
     ],
     "pricing_tags": [
       "paid",
@@ -139060,13 +139060,13 @@
       "us-south"
     ],
     "geo_tags": [
-      "eu-gb",
-      "eu-de",
       "us-south",
       "br-sao",
       "jp-tok",
       "us-east",
-      "au-syd"
+      "au-syd",
+      "eu-gb",
+      "eu-de"
     ],
     "pricing_tags": [
       "allow_internal_users",
@@ -167577,258 +167577,6 @@
     "localPngIcon": "/generated/icons/cf329950-0a3e-11e8-922e-f1366c6e1c83-hcx.png"
   },
   {
-    "id": "e8294950-6243-4f19-ad52-537270c5ceb5",
-    "_id": "e8294950-6243-4f19-ad52-537270c5ceb5",
-    "_rev": "51-c34fcfbbe3c8650a97a9eeab76184d4b",
-    "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::service:e8294950-6243-4f19-ad52-537270c5ceb5",
-    "name": "heimr-cps01",
-    "kind": "service",
-    "overview_ui": {
-      "en": {
-        "display_name": "heimr.co - Cloud Professional Services",
-        "long_description": "Heimr can manage and support your IBM Cloud environment.\nOur team is ready to build with our partners taylor made solution.",
-        "description": "We can manage and migrate your IBM Cloud environment"
-      }
-    },
-    "children_url": "https://globalcatalog.cloud.ibm.com/api/v1/e8294950-6243-4f19-ad52-537270c5ceb5/%2A",
-    "disabled": false,
-    "active": true,
-    "tags": [
-      "compute",
-      "consulting_tab",
-      "custom_kind_service",
-      "ibm_third_party",
-      "professional services",
-      "support_third_party"
-    ],
-    "provider": {
-      "name": "HEIMR"
-    },
-    "created": "2025-05-28T08:50:28.286404959-04:00",
-    "updated": "2026-12-01T08:07:02.646907564-05:00",
-    "complete": true,
-    "url": "https://globalcatalog.cloud.ibm.com/api/v1/e8294950-6243-4f19-ad52-537270c5ceb5?complete=true",
-    "images": {
-      "image": "https://heimr.co/wp-content/uploads/2025/01/heimr.logo_.white_.v2_square.png"
-    },
-    "metadata": {
-      "rc_compatible": false,
-      "other": {
-        "PC": {
-          "onboardingOfferingId": "abefbb32ebaa4583adc77881090a63e1:o:13d76741-85d1-4cd6-a110-35963b8b8b6d",
-          "support": {
-            "languages": [
-              "pt",
-              "en",
-              "es"
-            ],
-            "locations": [
-              "BR",
-              "AR",
-              "CL",
-              "CO",
-              "UY",
-              "US",
-              "GB"
-            ],
-            "process": "Cloud services related to workload movement and support, solution design. We are a technology boutique for enterprise clients, focusing on tailor-made solutions for business support. Support services depend on each contract.",
-            "status_url": "https://heimr.co",
-            "support_details": [
-              {
-                "availability": {
-                  "always_available": true,
-                  "times": [],
-                  "timezone": "America/Sao_Paulo"
-                },
-                "contact": "http://heimr.co",
-                "response_wait_time": {
-                  "type": "hour",
-                  "value": 8
-                },
-                "type": "support_site"
-              }
-            ],
-            "support_escalation": {
-              "contact": "noc@heimr.co",
-              "escalation_wait_time": {
-                "type": "hour",
-                "value": 1
-              },
-              "response_wait_time": {
-                "type": "hour",
-                "value": 1
-              }
-            },
-            "support_type": "third_party",
-            "url": "https://heimr.co"
-          }
-        }
-      },
-      "service": {
-        "type": "",
-        "iam_compatible": false,
-        "unique_api_key": false,
-        "rc_provisionable": true,
-        "bindable": false,
-        "async_provisioning_supported": false,
-        "async_unprovisioning_supported": false,
-        "user_defined_service": null,
-        "extension": null,
-        "plan_updateable": false,
-        "state": "",
-        "service_check_enabled": false,
-        "test_check_interval": 0,
-        "service_key_supported": false,
-        "custom_create_page_hybrid_enabled": false,
-        "parameters": [
-          {
-            "associations": null,
-            "description": null,
-            "displayname": "Cloud professional Services",
-            "hidden": false,
-            "i18n": null,
-            "invalidmessage": null,
-            "layout": null,
-            "name": "Cloud-professional-Services",
-            "options": [
-              {
-                "displayname": "Move",
-                "i18n": null,
-                "value": "Move"
-              },
-              {
-                "displayname": "Deploying",
-                "i18n": null,
-                "value": "Deploying"
-              },
-              {
-                "displayname": "Cloud Native",
-                "i18n": null,
-                "value": "Cloud Native"
-              },
-              {
-                "displayname": "Performance and Tuning",
-                "i18n": null,
-                "value": "Performance and Tuning"
-              },
-              {
-                "displayname": "Strategy",
-                "i18n": null,
-                "value": "Strategy"
-              },
-              {
-                "displayname": "Architecture",
-                "i18n": null,
-                "value": "Architecture"
-              },
-              {
-                "displayname": "Options",
-                "i18n": null,
-                "value": "Options"
-              }
-            ],
-            "optionsUrl": null,
-            "pattern": null,
-            "placeholder": null,
-            "readonly": false,
-            "required": false,
-            "type": "dropdown",
-            "validationUrl": null,
-            "value": "Options"
-          },
-          {
-            "associations": null,
-            "description": "Please if you have any questions, contact us at http://heimr.co",
-            "displayname": "Service Unit - Please set a quantity of PSU (Professional Services Unit)",
-            "hidden": false,
-            "i18n": null,
-            "invalidmessage": null,
-            "layout": null,
-            "name": "Service-Unit---Please-set-a-quantity-of-PSU-(Professional-Services-Unit)",
-            "options": null,
-            "optionsUrl": null,
-            "pattern": null,
-            "placeholder": null,
-            "readonly": false,
-            "required": false,
-            "type": "text",
-            "validationUrl": null,
-            "value": "1"
-          },
-          {
-            "associations": null,
-            "description": "",
-            "displayname": "Comercial email",
-            "hidden": false,
-            "i18n": null,
-            "invalidmessage": null,
-            "layout": null,
-            "name": "Comercial-email",
-            "optionsUrl": null,
-            "pattern": null,
-            "placeholder": null,
-            "readonly": false,
-            "required": false,
-            "type": "text",
-            "validationUrl": null,
-            "value": "youremail@yourdomain.com"
-          },
-          {
-            "associations": null,
-            "description": "",
-            "displayname": "Company Name",
-            "hidden": false,
-            "i18n": null,
-            "invalidmessage": null,
-            "layout": null,
-            "name": "Company-Name",
-            "options": null,
-            "optionsUrl": null,
-            "pattern": null,
-            "placeholder": null,
-            "readonly": false,
-            "required": false,
-            "type": "text",
-            "validationUrl": null,
-            "value": "Your Company Name"
-          }
-        ]
-      },
-      "ui": {
-        "strings": {
-          "en": {
-            "bullets": [
-              {
-                "description": "Cloud Architects, Analysts and Specialists",
-                "title": "Professional Services"
-              }
-            ]
-          }
-        },
-        "urls": {
-          "doc_url": "https://heimr.co/services/",
-          "terms_url": "https://heimr.co/ibm-cloud-professional-services-eula-en/"
-        }
-      },
-      "pricing": {
-        "origin": "pricing_catalog",
-        "url": "https://globalcatalog.cloud.ibm.com/api/v1/e8294950-6243-4f19-ad52-537270c5ceb5/pricing",
-        "starting_price": {},
-        "metrics": null
-      }
-    },
-    "visibility": {
-      "restrictions": "public"
-    },
-    "plans": [],
-    "description": "We can manage and migrate your IBM Cloud environment",
-    "longDescription": "Heimr can manage and support your IBM Cloud environment.\nOur team is ready to build with our partners taylor made solution.",
-    "displayName": "heimr.co - Cloud Professional Services",
-    "imageUrl": "https://heimr.co/wp-content/uploads/2025/01/heimr.logo_.white_.v2_square.png",
-    "geo_tags": [],
-    "localPngIcon": "/generated/icons/e8294950-6243-4f19-ad52-537270c5ceb5.png"
-  },
-  {
     "id": "cf329950-0a3e-11e8-922e-f1366c6e1c83-horizon",
     "_id": "cf329950-0a3e-11e8-922e-f1366c6e1c83-horizon",
     "_rev": "3-0d9b27ba19d670dd1d2544f44100f8b4",
@@ -170689,14 +170437,14 @@
           "security"
         ],
         "geo_tags": [
+          "eu-gb",
           "br-sao",
           "ca-tor",
           "eu-de",
           "eu-es",
           "jp-tok",
           "us-east",
-          "us-south",
-          "eu-gb"
+          "us-south"
         ],
         "pricing_tags": [
           "allow_internal_users",
@@ -180038,16 +179786,16 @@
       "us-south"
     ],
     "geo_tags": [
-      "br-sao",
-      "in-che",
       "jp-osa",
-      "ca-tor",
-      "ca-mon",
-      "au-syd",
-      "in-mum",
       "eu-es",
       "jp-tok",
       "us-east",
+      "ca-tor",
+      "ca-mon",
+      "au-syd",
+      "br-sao",
+      "in-che",
+      "in-mum",
       "eu-de",
       "eu-gb",
       "us-south"
@@ -244481,7 +244229,7 @@
   {
     "id": "b6049020-80f4-11eb-a0f7-e35ec9b4054f",
     "_id": "b6049020-80f4-11eb-a0f7-e35ec9b4054f",
-    "_rev": "560-3b334aa75a7dec2487963151df5871df",
+    "_rev": "562-739587c458420f70f998e1daa02c99e6",
     "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::service:b6049020-80f4-11eb-a0f7-e35ec9b4054f",
     "name": "quantum-computing",
     "kind": "service",
@@ -244563,7 +244311,7 @@
       "name": "IBM"
     },
     "created": "2021-11-02T16:37:00.323Z",
-    "updated": "2026-12-04T05:05:27.760013627-05:00",
+    "updated": "2026-12-07T14:28:32.964927874-05:00",
     "complete": true,
     "url": "https://globalcatalog.cloud.ibm.com/api/v1/b6049020-80f4-11eb-a0f7-e35ec9b4054f?complete=true",
     "images": {
@@ -267783,12 +267531,12 @@
       "watson"
     ],
     "geo_tags": [
-      "us-south",
       "us-east",
       "au-syd",
       "eu-de",
       "eu-gb",
-      "jp-tok"
+      "jp-tok",
+      "us-south"
     ],
     "pricing_tags": [
       "free",
@@ -289891,15 +289639,15 @@
       {
         "id": "8a1b0b0b-ac85-4abd-aa4e-3d1b29939ddd",
         "_id": "8a1b0b0b-ac85-4abd-aa4e-3d1b29939ddd",
-        "_rev": "14-4db741188fefafafbb55d29c50f982eb",
+        "_rev": "15-279a86d84329491c8f682d409b19e769",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:8a1b0b0b-ac85-4abd-aa4e-3d1b29939ddd",
         "name": "premium",
         "kind": "plan",
         "overview_ui": {
           "en": {
-            "display_name": "Premium",
-            "long_description": "Up to 50 devices\n20M Credits\nData retention: 1 month",
-            "description": "Up to 50 devices\n20M Credits\nData retention: 1 month"
+            "display_name": "Self Managed",
+            "long_description": "What's included:\nEverything in Free, plus:\nConnect cloud accounts, on-prem infrastructure and devices (servers, network, apps)\nMigrate Resources to Cloud (Covers IBM Cloud, VMware, HyperV, and AWS, with GCP and Azure coming soon)\nBackup and DR for VMs and Data (IBM Cloud and AWS)\nBackup and DR for On-Premise to Cloud (VMware, HyperV, KVM based VMs and Data)\nInfrastructure optimization recommendations\nMemory-driven intelligence & pattern learning\nLarge Infrastructure Assessment Report\nContinuous compliance & security (CIS, NIST, PCI, ISO, SOC2)\nSelf-Driven Cloud Migration - assess, design, provision, migrate, verify\nSelf-Managed Backup & Restore - Backup On-Premise VMs and Data to Cloud and Restore on-demand\nTeam Collaboration and member invitations\nEarlier access to new and advanced features",
+            "description": "What's included:\nEverything in Free, plus:\nConnect cloud accounts, on-prem infrastructure and devices (servers, network, apps)\nMigrate Resources to Cloud (Covers IBM Cloud, VMware, HyperV, and AWS, with GCP and Azure coming soon)\nBackup and DR for VMs and Data (IBM Cloud and AWS)\nBackup and DR for On-Premise to Cloud (VMware, HyperV, KVM based VMs and Data)\nInfrastructure optimization recommendations\nMemory-driven intelligence & pattern learning\nLarge Infrastructure Assessment Report\nContinuous compliance & security (CIS, NIST, PCI, ISO, SOC2)\nSelf-Driven Cloud Migration - assess, design, provision, migrate, verify\nSelf-Managed Backup & Restore - Backup On-Premise VMs and Data to Cloud and Restore on-demand\nTeam Collaboration and member invitations\nEarlier access to new and advanced features"
           }
         },
         "parent_id": "52e7e0a3-820b-447a-ad01-af292665a20e",
@@ -289933,7 +289681,7 @@
           "name": "Wanclouds Inc."
         },
         "created": "2025-12-31T05:53:08.878123527-05:00",
-        "updated": "2026-05-14T08:14:38.700711021-04:00",
+        "updated": "2026-12-07T04:46:08.266542209-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/8a1b0b0b-ac85-4abd-aa4e-3d1b29939ddd?complete=true",
         "metadata": {
@@ -290001,21 +289749,21 @@
         "visibility": {
           "restrictions": "public"
         },
-        "description": "Up to 50 devices\n20M Credits\nData retention: 1 month",
-        "displayName": "Premium"
+        "description": "What's included:\nEverything in Free, plus:\nConnect cloud accounts, on-prem infrastructure and devices (servers, network, apps)\nMigrate Resources to Cloud (Covers IBM Cloud, VMware, HyperV, and AWS, with GCP and Azure coming soon)\nBackup and DR for VMs and Data (IBM Cloud and AWS)\nBackup and DR for On-Premise to Cloud (VMware, HyperV, KVM based VMs and Data)\nInfrastructure optimization recommendations\nMemory-driven intelligence & pattern learning\nLarge Infrastructure Assessment Report\nContinuous compliance & security (CIS, NIST, PCI, ISO, SOC2)\nSelf-Driven Cloud Migration - assess, design, provision, migrate, verify\nSelf-Managed Backup & Restore - Backup On-Premise VMs and Data to Cloud and Restore on-demand\nTeam Collaboration and member invitations\nEarlier access to new and advanced features",
+        "displayName": "Self Managed"
       },
       {
         "id": "f3e9f157-5e81-4419-a6e1-af294c06d3b6",
         "_id": "f3e9f157-5e81-4419-a6e1-af294c06d3b6",
-        "_rev": "26-4175ef2db7375805fbd1947dbcb65529",
+        "_rev": "28-33eeff2df69e2edbb3881e150315c62b",
         "catalog_crn": "crn:v1:bluemix:public:globalcatalog::::plan:f3e9f157-5e81-4419-a6e1-af294c06d3b6",
         "name": "wanclouds-minimal-test",
         "kind": "plan",
         "overview_ui": {
           "en": {
-            "display_name": "Starter",
-            "long_description": "Up to 15 devices\n10M Credits\nData retention: 2 weeks",
-            "description": "Up to 15 devices\n10M Credits\nData retention: 2 weeks"
+            "display_name": "Manage with Wanclouds",
+            "long_description": "What's included:\nEverything in Self-Managed, plus:\nWanclouds will assign SREs, Ops Support staff to help manage the environment\nWanclouds will execute updates, optimizations, and fixes coordinated with the customer\nHelp setup and execute supported Migrations and DR expertises\nProvide 24x7 expert support\nMigrate Resources to Cloud (Covers IBM Cloud, VMware, HyperV, and AWS, with GCP and Azure coming soon) - covers VMs and attached data volumes\nBackup and DR for On-Premise to Cloud or within Clouds (VMware, HyperV, KVM based VMs and Data) - covers VMs and attached data volumes",
+            "description": "What's included:\nEverything in Self-Managed, plus:\nWanclouds will assign SREs, Ops Support staff to help manage the environment\nWanclouds will execute updates, optimizations, and fixes coordinated with the customer\nHelp setup and execute supported Migrations and DR expertises\nProvide 24x7 expert support\nMigrate Resources to Cloud (Covers IBM Cloud, VMware, HyperV, and AWS, with GCP and Azure coming soon) - covers VMs and attached data volumes\nBackup and DR for On-Premise to Cloud or within Clouds (VMware, HyperV, KVM based VMs and Data) - covers VMs and attached data volumes"
           }
         },
         "parent_id": "52e7e0a3-820b-447a-ad01-af292665a20e",
@@ -290045,7 +289793,7 @@
           "name": "Wanclouds Inc."
         },
         "created": "2025-10-08T05:45:23.043659538-04:00",
-        "updated": "2026-05-14T08:14:38.749379263-04:00",
+        "updated": "2026-12-07T04:48:39.98912787-05:00",
         "complete": true,
         "url": "https://globalcatalog.cloud.ibm.com/api/v1/f3e9f157-5e81-4419-a6e1-af294c06d3b6?complete=true",
         "metadata": {
@@ -290116,8 +289864,8 @@
         "visibility": {
           "restrictions": "public"
         },
-        "description": "Up to 15 devices\n10M Credits\nData retention: 2 weeks",
-        "displayName": "Starter"
+        "description": "What's included:\nEverything in Self-Managed, plus:\nWanclouds will assign SREs, Ops Support staff to help manage the environment\nWanclouds will execute updates, optimizations, and fixes coordinated with the customer\nHelp setup and execute supported Migrations and DR expertises\nProvide 24x7 expert support\nMigrate Resources to Cloud (Covers IBM Cloud, VMware, HyperV, and AWS, with GCP and Azure coming soon) - covers VMs and attached data volumes\nBackup and DR for On-Premise to Cloud or within Clouds (VMware, HyperV, KVM based VMs and Data) - covers VMs and attached data volumes",
+        "displayName": "Manage with Wanclouds"
       }
     ],
     "description": "Meet WANDA Agentic AI : Your 24/7 AIOps, AISecOps, Migrations, and Backup Assistant for Hybrid Cloud",
